@@ -11,8 +11,8 @@ from src.config import SITE_DIR, today_local
 from src.events_model import CATEGORIES, IMPORTANCE_ZH, Event
 
 DISCLAIMER = (
-    "数据来源:财报与预期来自 Yahoo Finance(yfinance);宏观/美联储日期来自 BLS/BEA/美联储官方"
-    "发布日历;期权到期/指数重构为日历推算;发布会/政策监管/IPO 为人工整理或 Nasdaq 抓取。日期可能变动或为预估,"
+    "数据来源:财报与预期来自 Yahoo Finance(yfinance);宏观/货币政策日期来自 BLS/BEA/ISM/ADP/"
+    "密歇根大学/Eurostat/美联储/日本央行等官方发布日历;期权到期/指数重构为日历推算;发布会/政策监管/IPO 为人工整理或 Nasdaq 抓取。日期可能变动或为预估,"
     "财报/IPO 精确日期与盘前盘后请以公司 IR 或来源链接为准。本页仅供研究参考,不构成投资建议。"
 )
 

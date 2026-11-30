@@ -296,6 +296,30 @@ def test_fomc_dates_are_decision_days():
             "2026-10-28", "2026-12-09"} <= fomc
 
 
+def test_curated_key_macro_week_2026_11_30_events():
+    """Key macro/central-bank events added for 2026-11-30..2026-12-04 carry
+    verified official metadata and valid times."""
+    evs = [e for e in static_events()
+           if "2026-11-30" <= e.date <= "2026-12-04" and e.category in {"macro", "fed"}]
+    by_title = {e.title: e for e in evs}
+    expected = {
+        "日本央行行长植田和男名古屋讲话": ("2026-11-30", "fed", "", 3),
+        "欧元区 CPI 通胀初值 (11月, HICP)": ("2026-12-01", "macro", "05:00", 2),
+        "美国 ISM 制造业 PMI (11月)": ("2026-12-01", "macro", "10:00", 2),
+        "美国 JOLTS 职位空缺 (10月)": ("2026-12-01", "macro", "10:00", 2),
+        "美国 ADP 就业报告 (11月, 小非农)": ("2026-12-02", "macro", "08:15", 2),
+        "美国 ISM 服务业 PMI (11月)": ("2026-12-03", "macro", "10:00", 2),
+        "非农就业报告 (11月)": ("2026-12-04", "macro", "08:30", 3),
+        "密歇根大学消费者信心初值 (12月)": ("2026-12-04", "macro", "10:00", 2),
+    }
+    assert set(expected) <= set(by_title)
+    for title, (date, cat, time_et, imp) in expected.items():
+        ev = by_title[title]
+        assert (ev.date, ev.category, ev.time_et, ev.importance) == (date, cat, time_et, imp)
+        assert ev.source_url.startswith("https://")
+        assert ev.meta.get("verified_on")
+
+
 def test_earnings_events_includes_day_zero(monkeypatch):
     """An earnings report dated 'today' is still upcoming (US AMC happens
     overnight Beijing time) and must not vanish from the calendar."""
