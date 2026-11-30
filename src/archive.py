@@ -118,7 +118,7 @@ def archive_expired(today: dt.date,
         return 0
     cutoff = today.isoformat()
     expired = [e for e in prev.get("events", [])
-               if e.get("date") and e["date"] < cutoff]
+               if e.get("date") and ((e.get("meta") or {}).get("viewer_date") or e["date"]) < cutoff]
     if not expired:
         return 0
 

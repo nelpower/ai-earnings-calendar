@@ -310,9 +310,20 @@ def run(
     rest = [e for e in events if e not in scraped_ipos]
     events = _merge_ipo_events(rest, scraped_ipos, conflicts)
     events = _coalesce_earnings(events)
+    # The 180-day estimate from the IPO feed is a fallback, not a second
+    # occurrence when a prospectus gives the date. This also covers recovery.
+    official_lockups = [e for e in static if e.category == "ipo"
+                        and e.meta.get("event_type") == "lockup"
+                        and e.meta.get("date_confirmed") is True]
+    events = [e for e in events if e.meta.get("source") != "nasdaq_lockup"
+              or not any(same_event(e, official) for official in official_lockups)]
 
-    # keep only events inside the display window [today, today+horizon]
-    events = [e for e in events if today <= _d(e.date) <= end]
+    # A curated U.S. time can fall on the following Beijing day. Keep it
+    # through that day even when a refresh runs before the actual event.
+    def window_day(e: Event) -> dt.date:
+        return _d(e.meta.get("viewer_date") or e.date)
+
+    events = [e for e in events if today <= window_day(e) <= end]
     events.sort(key=lambda e: (e.date, -e.importance, e.category))
     events = track_events(events, previous, today)
 
@@ -321,7 +332,7 @@ def run(
                           len(config.load_companies()), len(issuers), conflicts)
 
     def days(e: Event) -> int:
-        return (_d(e.date) - today).days
+        return (window_day(e) - today).days
 
     this_week = [e for e in events if days(e) <= window_days]
     upcoming = [e for e in events if window_days < days(e) <= horizon_days]

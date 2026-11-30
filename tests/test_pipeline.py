@@ -284,3 +284,37 @@ def test_legacy_combined_record_migrates_without_advancing_component_age():
     assert event.meta["estimates_last_verified"] == "2026-11-15"
     assert event.meta["date_last_verified"] == "2026-11-16"
 
+
+
+@pytest.mark.parametrize("nasdaq_status", ["ok", "failed"])
+def test_spcx_prospectus_lockup_replaces_estimate_and_preserves_ics_identity(
+        monkeypatch, tmp_path, nasdaq_status):
+    uid = "f9bd42c85f3891d825a6592c@ai-earnings-calendar"
+    old = Event(date="2026-12-09", category="ipo", title="SPCX 解禁",
+                tickers=["SPCX"], meta={"source": "nasdaq_lockup", "event_type": "lockup",
+                "source_partition": "2026-06", "ics_uid": uid, "revision": 0,
+                "event_id": uid.split("@")[0], "identity_generated": True})
+    out, site = tmp_path / "out", tmp_path / "site"
+    out.mkdir()
+    (out / "events.json").write_text(json.dumps({"events": [old.to_dict()]}))
+
+    def lockups(*args):
+        record_status("nasdaq_lockup", "2026-06", nasdaq_status)
+        return [old] if nasdaq_status == "ok" else []
+
+    monkeypatch.setattr(pipeline, "lockup_events", lockups)
+    monkeypatch.setattr(pipeline, "earnings_events", lambda *a, **k: [])
+    monkeypatch.setattr(pipeline, "ipo_events", lambda *a: [])
+
+    for day in (8, 9):
+        buckets = pipeline.run(outputs_dir=out, site_dir=site, today=dt.date(2026, 12, day))
+        spcx = [e for bucket in buckets for e in bucket if "SPCX" in e.tickers]
+        assert len(spcx) == 1 and spcx[0].date == "2026-12-08"
+        assert spcx[0].meta["ics_uid"] == uid and spcx[0].meta["revision"] == 1
+        ics = (site / "events.ics").read_text()
+        assert ics.count(f"UID:{uid}") == 1 and "DTSTART:20261208T210000Z" in ics
+    archive = out / "archive.jsonl"
+    assert not archive.exists() or uid not in archive.read_text()
+    pipeline.run(outputs_dir=out, site_dir=site, today=dt.date(2026, 12, 10))
+    assert uid not in (site / "events.ics").read_text()
+    assert uid in (out / "archive.jsonl").read_text()
