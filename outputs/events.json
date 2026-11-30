@@ -976,6 +976,32 @@
       }
     },
     {
+      "date": "2026-12-08",
+      "category": "ipo",
+      "title": "SpaceX（SPCX）剩余 180 天锁定期届满",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "16:00",
+      "tickers": [
+        "SPCX"
+      ],
+      "watch": "美东 12 月 8 日正常收盘后（北京时间 12 月 9 日 05:00）。仅涉及该批剩余受限股，不含马斯克股份；解除转让限制不代表实际卖出。",
+      "source_url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
+      "meta": {
+        "event_id": "f9bd42c85f3891d825a6592c",
+        "event_type": "lockup",
+        "date_confirmed": true,
+        "verified_on": "2026-11-30",
+        "viewer_date": "2026-12-09",
+        "identity_generated": false,
+        "ics_uid": "f9bd42c85f3891d825a6592c@ai-earnings-calendar",
+        "revision": 1,
+        "modified_on": "2026-11-30",
+        "original_proposed_date": "2026-12-09",
+        "previous_date": "2026-12-09"
+      }
+    },
+    {
       "date": "2026-12-09",
       "category": "conference",
       "title": "Barclays 24th Annual Global Technology Conference",
@@ -1101,32 +1127,6 @@
         "event_id": "0025d7694908eadc66605107",
         "identity_generated": true,
         "ics_uid": "2026-12-09-earnings-915e36b121@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-11-16"
-      }
-    },
-    {
-      "date": "2026-12-09",
-      "category": "ipo",
-      "title": "SPACE EXPLORATION TECHNOLOGIES CORP 解禁 (SPCX, IPO+180天)",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "SPCX"
-      ],
-      "watch": "IPO(2026-06-12) 常规锁定期届满,内部人/早期投资者可开始减持;留意供给冲击、大宗折价与股价压力。180 天为常规假设,精确日以招股书为准",
-      "source_url": "https://www.nasdaq.com/market-activity/ipos",
-      "meta": {
-        "source": "nasdaq_lockup",
-        "source_partition": "2026-06",
-        "last_verified": "2026-11-30",
-        "event_type": "lockup",
-        "ipo_date": "2026-06-12",
-        "assumed_lockup_days": 180,
-        "event_id": "f9bd42c85f3891d825a6592c",
-        "identity_generated": true,
-        "ics_uid": "f9bd42c85f3891d825a6592c@ai-earnings-calendar",
         "revision": 0,
         "modified_on": "2026-11-16"
       }
