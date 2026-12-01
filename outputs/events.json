@@ -458,6 +458,66 @@
       }
     },
     {
+      "date": "2026-12-01",
+      "category": "macro",
+      "title": "欧元区 CPI 通胀初值 (11月, HICP)",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "05:00",
+      "tickers": [],
+      "watch": "11:00 CET / 北京时间 18:00 发布;影响欧央行降息节奏、欧美利差与美元指数,联动全球债市与跨国科技股风险偏好",
+      "source_url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
+      "meta": {
+        "verified_on": "2026-11-30",
+        "verification_url": "https://ec.europa.eu/eurostat/web/main/news/release-calendar",
+        "event_id": "771396e2eab44f9c99b7be32",
+        "identity_generated": true,
+        "ics_uid": "771396e2eab44f9c99b7be32@ai-earnings-calendar",
+        "revision": 0,
+        "modified_on": "2026-12-01"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "category": "macro",
+      "title": "美国 ISM 制造业 PMI (11月)",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "10:00",
+      "tickers": [],
+      "watch": "关注总指数、新订单与物价支付分项;直接牵动 10 年期美债收益率及制造业/半导体周期预期",
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/pmi/",
+      "meta": {
+        "verified_on": "2026-11-30",
+        "verification_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+        "event_id": "e0ae4fabc447eba47d011fc1",
+        "identity_generated": true,
+        "ics_uid": "e0ae4fabc447eba47d011fc1@ai-earnings-calendar",
+        "revision": 0,
+        "modified_on": "2026-12-01"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "category": "macro",
+      "title": "美国 JOLTS 职位空缺 (10月)",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "10:00",
+      "tickers": [],
+      "watch": "美联储重点跟踪的劳动力供需紧俏度指标,与 12/4 非农共同校准 12/8-9 FOMC 前的降息定价",
+      "source_url": "https://www.bls.gov/news.release/jolts.nr0.htm",
+      "meta": {
+        "verified_on": "2026-11-30",
+        "verification_url": "https://www.bls.gov/schedule/2026/12_sched.htm",
+        "event_id": "3c19064a46717eda09cadf0f",
+        "identity_generated": true,
+        "ics_uid": "3c19064a46717eda09cadf0f@ai-earnings-calendar",
+        "revision": 0,
+        "modified_on": "2026-12-01"
+      }
+    },
+    {
       "date": "2026-12-02",
       "category": "earnings",
       "title": "Salesforce 财报",
@@ -580,6 +640,26 @@
         "modified_on": "2026-11-25",
         "original_proposed_date": "2026-12-09",
         "previous_date": "2026-12-09"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "category": "macro",
+      "title": "美国 ADP 就业报告 (11月, 小非农)",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "08:15",
+      "tickers": [],
+      "watch": "周五官方非农前最重要的私营部门就业前瞻,超预期波动常直接驱动短端美债与股指期货盘前定价",
+      "source_url": "https://adpemploymentreport.com/",
+      "meta": {
+        "verified_on": "2026-11-30",
+        "verification_url": "https://adpemploymentreport.com/",
+        "event_id": "2a4b1e922bc5e0b6ab101f22",
+        "identity_generated": true,
+        "ics_uid": "2a4b1e922bc5e0b6ab101f22@ai-earnings-calendar",
+        "revision": 0,
+        "modified_on": "2026-12-01"
       }
     },
     {
@@ -812,6 +892,26 @@
       }
     },
     {
+      "date": "2026-12-03",
+      "category": "macro",
+      "title": "美国 ISM 服务业 PMI (11月)",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "10:00",
+      "tickers": [],
+      "watch": "美国经济占比超七成的核心部门景气度,重点看价格支付与就业分项对通胀粘性及美债收益率的冲击",
+      "source_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+      "meta": {
+        "verified_on": "2026-11-30",
+        "verification_url": "https://www.ismworld.org/supply-management-news-and-reports/reports/ism-report-on-business/",
+        "event_id": "a9229696be48d3571385bde8",
+        "identity_generated": true,
+        "ics_uid": "a9229696be48d3571385bde8@ai-earnings-calendar",
+        "revision": 0,
+        "modified_on": "2026-12-01"
+      }
+    },
+    {
       "date": "2026-12-04",
       "category": "macro",
       "title": "非农就业报告 (11月)",
@@ -829,6 +929,26 @@
         "ics_uid": "2026-12-04-macro-824413f316@ai-earnings-calendar",
         "revision": 0,
         "modified_on": "2026-11-16"
+      }
+    },
+    {
+      "date": "2026-12-04",
+      "category": "macro",
+      "title": "密歇根大学消费者信心初值 (12月)",
+      "importance": 2,
+      "end_date": "",
+      "time_et": "10:00",
+      "tickers": [],
+      "watch": "紧接非农后 1.5 小时发布;重点关注 1 年/5 年通胀预期分项,易放大非农日美债收益率与成长股波动",
+      "source_url": "https://www.sca.isr.umich.edu/",
+      "meta": {
+        "verified_on": "2026-11-30",
+        "verification_url": "https://www.sca.isr.umich.edu/",
+        "event_id": "50fd4e36a203411e32e87a03",
+        "identity_generated": true,
+        "ics_uid": "50fd4e36a203411e32e87a03@ai-earnings-calendar",
+        "revision": 0,
+        "modified_on": "2026-12-01"
       }
     },
     {
