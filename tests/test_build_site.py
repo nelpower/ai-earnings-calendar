@@ -142,3 +142,20 @@ def test_health_panel_displays_coverage_drop_and_seed_horizon_warnings():
     assert "财报日程由 30 条降至 0 条" in html
     assert "宏观人工日程仅覆盖至 2026-12-23" in html
 
+
+def test_week_strip_high_filter_search_and_theme_controls():
+    events = [
+        Event(date="2026-06-12", time_et="08:30", category="macro",
+              title="非农就业报告", importance=3, watch="关注就业"),
+        Event(date="2026-06-15", category="earnings", title="NVIDIA 财报",
+              importance=2, tickers=["NVDA"], watch="数据中心指引"),
+    ]
+    html = build_html(events, [], today=TODAY)
+    assert "未来 7 天催化节奏" in html
+    assert 'href="#day-2026-06-12"' in html
+    assert 'id="high-toggle"' in html and "function toggleHigh(" in html
+    assert 'id="search-input"' in html and "function onSearch(" in html
+    assert "function toggleTheme(" in html
+    assert 'data-imp="3"' in html and 'is-high' in html
+
+
