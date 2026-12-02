@@ -318,3 +318,51 @@ def test_spcx_prospectus_lockup_replaces_estimate_and_preserves_ics_identity(
     pipeline.run(outputs_dir=out, site_dir=site, today=dt.date(2026, 12, 10))
     assert uid not in (site / "events.ics").read_text()
     assert uid in (out / "archive.jsonl").read_text()
+
+
+def test_beijing_midnight_keeps_us_reports_and_multiday_site_and_ics(monkeypatch, tmp_path):
+    utc = dt.timezone.utc
+    out, site = tmp_path / "out", tmp_path / "site"
+    out.mkdir()
+    uid = "2026-11-30-conference-7f6e0b3059@ai-earnings-calendar"
+    report = Event("2026-12-01", "earnings", "Marvell 财报", tickers=["MRVL"])
+    timed = Event("2026-12-01", "earnings", "Credo 财报", tickers=["CRDO"], time_et="17:00")
+    (out / "events.json").write_text(json.dumps({"events": [report.to_dict(), timed.to_dict()]}))
+    sources = []
+    monkeypatch.setattr("src.archive._earnings_outcome", lambda *a: None)
+
+    def yahoo(market_day, horizon, throttle=0):
+        sources.append(market_day)
+        return [report] if market_day == dt.date(2026, 12, 1) else []
+
+    def official(today, horizon, previous, **kw):
+        assert today == dt.date(2026, 12, 2) if kw else True
+        if kw:
+            assert kw["event_start"] == dt.date(2026, 12, 1)
+            return [timed], []
+        return [], []
+
+    monkeypatch.setattr(pipeline, "earnings_events", yahoo)
+    monkeypatch.setattr(pipeline, "discover", official)
+    early = dt.datetime(2026, 12, 1, 16, 6, tzinfo=utc)
+    wk, _ = pipeline.run(outputs_dir=out, site_dir=site, now=early, use_ipo=False)
+    assert sources == [dt.date(2026, 12, 1)]
+    assert {e.title for e in wk} >= {report.title, timed.title, "AWS re:Invent 2026 (Las Vegas)"}
+    html = (site / "index.html").read_text()
+    group = html.split('id="day-2026-12-02"', 1)[1].split('class="daygrp"', 1)[0]
+    assert all(e in group for e in (report.title, timed.title, "AWS re:Invent"))
+    ics = (site / "events.ics").read_text()
+    assert ics.count(f"UID:{uid}") == 1 and "DTEND;VALUE=DATE:20261205" in ics
+    assert "DTSTART:20261201T220000Z" in ics
+    arch = out / "archive.jsonl"
+    assert not any(x in arch.read_text() for x in ("MRVL", "CRDO", "re:Invent")) if arch.exists() else True
+
+    # 00:30 New York and 21:30 Las Vegas still on the Dec 4 event date.
+    late = dt.datetime(2026, 12, 5, 5, 30, tzinfo=utc)
+    wk, _ = pipeline.run(outputs_dir=out, site_dir=site, now=late, use_ipo=False,
+                         use_discovery=False)
+    assert any("re:Invent" in e.title for e in wk)
+    wk, _ = pipeline.run(outputs_dir=out, site_dir=site,
+                         now=late.replace(hour=8), use_ipo=False, use_discovery=False)
+    assert not any("re:Invent" in e.title for e in wk)
+    assert uid in arch.read_text()

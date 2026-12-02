@@ -100,7 +100,8 @@ Generated artifacts:
 | `outputs/events.json` | Committed event state and stable identities |
 | `outputs/source_status.json` | Collection health, coverage, conflicts and review deadlines |
 | `outputs/candidates.json` | Persistent official-announcement review queue |
-| `outputs/archive.jsonl` | Append-only past-date/outcome archive |
+| `outputs/archive.jsonl` | Expired events; pending earnings outcomes are filled once the surrounding regular sessions have closed |
+| `outputs/archive_quarantine.jsonl` | Original legacy rows with provably pre-close quotes or a still-active event, plus commit provenance |
 | `site/index.html` | Standalone homepage |
 | `site/events.json` | Current this-week/upcoming event data |
 | `site/events.ics` | Subscribe from Apple/Google Calendar |

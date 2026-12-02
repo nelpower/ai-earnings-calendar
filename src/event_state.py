@@ -103,7 +103,7 @@ def track_events(events: list[Event], previous: list[Event], today: dt.date) -> 
         meta["event_id"] = explicit or old_meta.get("event_id") or meta.get("event_id") or hashlib.sha256(seed.encode()).hexdigest()[:24]
         meta["identity_generated"] = not bool(explicit)
         # First migration retains the UID already downloaded by subscribers.
-        meta["ics_uid"] = old_meta.get("ics_uid") or (legacy_uid(old) if old else f'{meta["event_id"]}@ai-earnings-calendar')
+        meta["ics_uid"] = old_meta.get("ics_uid") or (legacy_uid(old) if old else meta.get("ics_uid") or f'{meta["event_id"]}@ai-earnings-calendar')
         revision = old_meta.get("revision", 0)
         changed = bool(old and _calendar_content(old) != _calendar_content(event))
         meta["revision"] = revision + int(changed)

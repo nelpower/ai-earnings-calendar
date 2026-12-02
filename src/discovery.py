@@ -227,7 +227,7 @@ def _event(title: str, url: str, date_value: str, source: dict, today: dt.date,
            horizon_days: int, issuers: list[dict], time_et: str = "",
            status: str = "confirmed") -> Event | None:
     day = _date(date_value)
-    if not day or not today <= dt.date.fromisoformat(day) <= today + dt.timedelta(days=horizon_days):
+    if not day or not source.get("_event_start", today) <= dt.date.fromisoformat(day) <= today + dt.timedelta(days=horizon_days):
         return None
     matched = _matches(title, source, issuers)
     if not matched and not _AI_TERMS.search(title):
@@ -523,7 +523,8 @@ def _html(text: str, source: dict, today: dt.date, horizon: int,
 
 
 def discover(today: dt.date, horizon_days: int,
-             previous_candidates: list[dict] | None = None) -> tuple[list[Event], list[dict]]:
+             previous_candidates: list[dict] | None = None, *,
+             event_start: dt.date | None = None) -> tuple[list[Event], list[dict]]:
     """Return verified events and a persistent review queue of official leads.
 
     Unseen previous candidates remain visible (e.g. a source failed). Human
@@ -543,6 +544,8 @@ def discover(today: dt.date, horizon_days: int,
     events = {}
     for raw in sources:
         source = dict(raw)
+        if event_start is not None:
+            source["_event_start"] = event_start
         source["url"] = source["url"].format(year=today.year)
         sid = source["id"]
         try:
