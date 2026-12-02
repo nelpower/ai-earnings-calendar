@@ -6,7 +6,7 @@
   "official_source_count": 17,
   "failed_partitions": 7,
   "stale_events": 0,
-  "pending_candidates": 204,
+  "pending_candidates": 206,
   "event_counts": {
     "conference": 1,
     "earnings": 15,
@@ -2225,7 +2225,7 @@
       "detail": "Nasdaq priced.rows must be an explicit list",
       "checked_on": "2026-12-03",
       "last_success": "",
-      "consecutive_failures": 51
+      "consecutive_failures": 52
     },
     {
       "source": "nasdaq_ipo",
@@ -2237,7 +2237,7 @@
       "detail": "Nasdaq priced.rows must be an explicit list",
       "checked_on": "2026-12-03",
       "last_success": "",
-      "consecutive_failures": 50
+      "consecutive_failures": 51
     },
     {
       "source": "nasdaq_lockup",
@@ -2267,9 +2267,9 @@
       "source": "official_discovery",
       "partition": "amd_events",
       "status": "ok",
-      "fetched": 9,
+      "fetched": 8,
       "accepted": 1,
-      "rejected": 8,
+      "rejected": 7,
       "detail": "1 verified calendar event(s); 0 review lead(s)",
       "checked_on": "2026-12-03",
       "last_success": "2026-12-03",
@@ -2297,7 +2297,7 @@
       "detail": "ValueError: redirect outside configured official domains",
       "checked_on": "2026-12-03",
       "last_success": "2026-11-20",
-      "consecutive_failures": 38
+      "consecutive_failures": 39
     },
     {
       "source": "official_discovery",
@@ -2333,7 +2333,7 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.bls.gov/schedule/2026/home.htm",
       "checked_on": "2026-12-03",
       "last_success": "",
-      "consecutive_failures": 51
+      "consecutive_failures": 52
     },
     {
       "source": "official_discovery",
@@ -2399,7 +2399,7 @@
       "source": "official_discovery",
       "partition": "openai_news",
       "status": "ok",
-      "fetched": 1435,
+      "fetched": 1436,
       "accepted": 24,
       "rejected": 0,
       "detail": "0 verified calendar event(s); 24 review lead(s)",
@@ -2417,7 +2417,7 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0000002488.json",
       "checked_on": "2026-12-03",
       "last_success": "",
-      "consecutive_failures": 51
+      "consecutive_failures": 52
     },
     {
       "source": "official_discovery",
@@ -2429,7 +2429,7 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0002130357.json",
       "checked_on": "2026-12-03",
       "last_success": "",
-      "consecutive_failures": 51
+      "consecutive_failures": 52
     },
     {
       "source": "official_discovery",
@@ -2441,7 +2441,7 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0001045810.json",
       "checked_on": "2026-12-03",
       "last_success": "",
-      "consecutive_failures": 51
+      "consecutive_failures": 52
     },
     {
       "source": "official_discovery",
