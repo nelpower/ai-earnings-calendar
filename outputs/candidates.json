@@ -46,8 +46,8 @@
       "last_seen": "2026-12-02",
       "matched_issuers": [],
       "review_status": "needs_review",
-      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。",
-      "content_hash": "f07ac5e9695449932f97"
+      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
+      "content_hash": "71caa88196464f6715d9"
     },
     {
       "id": "official-fd109fdc361c3cd3d582",
@@ -247,6 +247,22 @@
       "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-justin-boitano-agents-security/",
       "source_id": "nvidia_news",
       "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-cf27354991a560a86d23",
+      "title": "Moolenaar: “Jensen Huang Has Been Very Naive About the Challenge We Face From China”",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china",
+      "source_id": "house_china_select",
+      "category": "policy",
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
@@ -960,6 +976,22 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
+      "id": "official-64afb9cddd375a36a047",
+      "title": "Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
+      "source_id": "house_foreign_affairs",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
       "id": "official-62c29840a6d653ff3399",
       "title": "Joint Investigation Report: China is Trying to Get U.S. Companies Addicted to Chinese AI Models",
       "url": "https://chinaselectcommittee.house.gov/media/press-releases/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models",
@@ -1249,6 +1281,22 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
+      "id": "official-208b3a1dea49e9e64901",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-02",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
       "id": "official-1fe865b94b32dec393be",
       "title": "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operating Systems Running on Device",
       "url": "https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/",
@@ -1470,6 +1518,22 @@
       "priority": 2,
       "published_date": "2026-11-09",
       "first_seen": "2026-11-16",
+      "last_seen": "2026-12-02",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-761f4df0826de6447655",
+      "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-02",
       "last_seen": "2026-12-02",
       "matched_issuers": [
         "amd"
