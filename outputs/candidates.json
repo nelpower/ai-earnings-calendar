@@ -178,6 +178,22 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
+      "id": "official-de58f1450b0efceb71a3",
+      "title": "Continue Reading",
+      "url": "https://www.banking.senate.gov/newsroom/minority/us-senators-want-to-see-nvidias-internal-investigation-of-ceos-misconduct",
+      "source_id": "senate_banking_news",
+      "category": "policy",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
       "id": "official-d180b694f5a096ddccb1",
       "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
       "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
@@ -364,6 +380,22 @@
       "last_seen": "2026-12-04",
       "matched_issuers": [
         "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-bf8ca1f193d0a6c2772a",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "matched_issuers": [
+        "nvidia"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -947,6 +979,22 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
+      "id": "official-55954b21724c2a01dc8b",
+      "title": "Continue Reading",
+      "url": "https://www.banking.senate.gov/newsroom/minority/warren-closing-questions-for-nvidia-ceo-jensen-huang",
+      "source_id": "senate_banking_news",
+      "category": "policy",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
       "id": "official-550f4d88633d42452645",
       "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
       "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
@@ -1067,6 +1115,22 @@
       "category": "policy",
       "priority": 3,
       "published_date": "2026-12-02",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-3a9595ec72d2a84a6388",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
       "last_seen": "2026-12-04",
       "matched_issuers": [
