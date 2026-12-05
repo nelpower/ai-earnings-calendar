@@ -46,7 +46,7 @@
       "last_seen": "2026-12-05",
       "matched_issuers": [],
       "review_status": "needs_review",
-      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
+      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。",
       "content_hash": "6e4035ef8f562f735b12"
     },
     {
@@ -114,6 +114,22 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
+      "id": "official-ef6f4eb53047fa80de96",
+      "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview",
+      "source_id": "house_foreign_affairs",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
       "id": "official-ed36a6f663ddfbb00cf6",
       "title": "People must remain in control of the future",
       "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
@@ -125,6 +141,22 @@
       "last_seen": "2026-12-05",
       "matched_issuers": [
         "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-ec4827fdf492312cfab4",
+      "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Jensen Huang Transcribed Interview",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-jensen-huang-transcribed-interview-0",
+      "source_id": "house_foreign_affairs",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "matched_issuers": [
+        "nvidia"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -178,6 +210,22 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
+      "id": "official-df089297531bee7d2d1d",
+      "title": "Chairmen Moolenaar and Mast Release Complete Transcript of Jensen Huang Transcribed Interview",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview",
+      "source_id": "house_china_select",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
       "id": "official-de58f1450b0efceb71a3",
       "title": "Continue Reading",
       "url": "https://www.banking.senate.gov/newsroom/minority/us-senators-want-to-see-nvidias-internal-investigation-of-ceos-misconduct",
@@ -189,6 +237,22 @@
       "last_seen": "2026-12-05",
       "matched_issuers": [
         "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-d5586bff1aad9fb6a4c5",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-04",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "matched_issuers": [
+        "openai"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
