@@ -100,11 +100,17 @@ Generated artifacts:
 | `outputs/events.json` | Committed event state and stable identities |
 | `outputs/source_status.json` | Collection health, coverage, conflicts and review deadlines |
 | `outputs/candidates.json` | Persistent official-announcement review queue |
-| `outputs/archive.jsonl` | Append-only past-date/outcome archive |
+| `outputs/archive.jsonl` | Expired events; pending earnings outcomes wait for completed regular sessions and exact dated close bars |
+| `outputs/archive_quarantine.jsonl` | Original superseded rows (pre-close quotes, still-active events, or verified historical earnings replays), with commit provenance |
 | `site/index.html` | Standalone homepage |
 | `site/events.json` | Current this-week/upcoming event data |
 | `site/events.ics` | Subscribe from Apple/Google Calendar |
 | `site/source_status.json`, `site/candidates.json` | Public diagnostic and review exports |
+
+For verified historical earnings replays, `release_evidence` identifies the filing,
+`close_source_url` identifies the dated closes, and `reaction_window` identifies
+the sessions used for `reaction_pct`. Unverified timing never yields an
+unqualified reaction; conditional comparisons require a complete session set.
 
 US events use Eastern calendar dates. The data day/header uses Beijing time.
 No IPO first-trade hour is invented. Non-USD revenue uses its reporting

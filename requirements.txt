@@ -4,6 +4,8 @@ yfinance==1.8.0      # verified exception propagation; bump only with regression
 tzdata               # zoneinfo data for US/Eastern "today" (Windows/CI)
 requests>=2.31       # official-source discovery and Nasdaq adapters
 
+exchange-calendars>=4.5,<5  # XNYS (US equity regular sessions, holidays and early closes)
+
 # Dev / tests
 pytest>=7.0
 
