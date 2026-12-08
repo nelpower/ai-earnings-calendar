@@ -20,6 +20,7 @@ from src.archive import archive_expired
 from src.build_ics import build_ics
 from src.build_site import build_site
 from src.events_model import Event
+from src.event_window import EASTERN, VIEWER, display_span, is_expired, run_clock, visible_day
 from src.event_state import same_event, track_events
 from src.quality import (build_report, carry_source_history, read_json,
                          recover_failed, workflow_summary, write_report)
@@ -163,7 +164,8 @@ def _merge_official_events(current: list[Event], official: list[Event],
 def _restore_earnings_components(events: list[Event], previous: list[Event],
                                  source_reports: list[dict], today: dt.date,
                                  previous_day: str = "",
-                                 conflicts: list[dict] | None = None) -> list[Event]:
+                                 conflicts: list[dict] | None = None,
+                                 now: dt.datetime | None = None) -> list[Event]:
     """A source outage cannot undo the other source's last verified component.
 
     Only still-future previous reports can backstop a current one. An expired
@@ -179,8 +181,10 @@ def _restore_earnings_components(events: list[Event], previous: list[Event],
             continue
         event = _earnings_provenance(item, today.isoformat())
         olds = [old for old in previous if old.category == "earnings"
-                and old.date >= today.isoformat() and same_event(old, event)
-                and abs((_d(old.date) - _d(event.date)).days) <= 45]
+                and (not is_expired(old, now) if now else old.date >= today.isoformat())
+                and same_event(old, event)
+                and abs((_d(old.date) - _d(event.date)).days)
+                <= (7 if old.date < today.isoformat() else 45)]
         old = min(olds, key=lambda e: abs((_d(e.date) - _d(event.date)).days)) if olds else None
         if old:
             old = _earnings_provenance(old, previous_day or "未知")
@@ -268,8 +272,12 @@ def run(
     use_ipo: bool = True,
     use_discovery: bool = True,
     today: dt.date | None = None,
+    now: dt.datetime | None = None,
 ) -> tuple[list[Event], list[Event]]:
-    today = today or config.today_local()   # Beijing calendar day
+    now = run_clock(today, now)
+    today = now.astimezone(VIEWER).date()
+    market_day = now.astimezone(EASTERN).date()
+    market_horizon = horizon_days + (today - market_day).days
     end = today + dt.timedelta(days=horizon_days)
     reset_health(today)
     previous_payload = read_json(outputs_dir / config.EVENTS_JSON.name, {})
@@ -281,30 +289,31 @@ def run(
     # Archive yesterday's expired events BEFORE events.json gets overwritten —
     # the outcome library compounds daily; a failure here never blocks the run.
     try:
-        archive_expired(today, outputs_dir, throttle=throttle)
+        archive_expired(today, outputs_dir, throttle=throttle, now=now)
     except Exception as exc:  # noqa: BLE001
         print(f"[archive] skipped ({exc})")
 
     events: list[Event] = []
     static = static_events()
     events += static
-    events += deterministic_events(today, end)
+    events += deterministic_events(market_day, end)
     events += industry_events(today, end)
     if use_ipo:
-        events = _merge_ipo_events(events, ipo_events(today, horizon_days), conflicts)
-        events += lockup_events(today, horizon_days)
+        events = _merge_ipo_events(events, ipo_events(market_day, market_horizon), conflicts)
+        events += lockup_events(market_day, market_horizon)
 
-    events += earnings_events(today, horizon_days, throttle=throttle)
+    events += earnings_events(market_day, market_horizon, throttle=throttle)
     candidates = previous_candidates
     official = []
     if use_discovery:
-        official, candidates = discover(today, horizon_days, previous_candidates)
+        bounds = {"event_start": market_day} if market_day < today else {}
+        official, candidates = discover(today, horizon_days, previous_candidates, **bounds)
     source_reports = carry_source_history(reports(), previous_report)
     events = _merge_official_events(events, official, conflicts, today)
     events = recover_failed(events, previous, source_reports, today,
-                            previous_payload.get("generated", ""))
+                            previous_payload.get("generated", ""), now=now)
     events = _restore_earnings_components(events, previous, source_reports, today,
-                                          previous_payload.get("generated", ""), conflicts)
+                                          previous_payload.get("generated", ""), conflicts, now=now)
     # A cached Nasdaq record must not duplicate a curated IPO backstop.
     scraped_ipos = [e for e in events if e.category == "ipo" and e.meta.get("source") == "nasdaq_ipo"]
     rest = [e for e in events if e not in scraped_ipos]
@@ -318,13 +327,19 @@ def run(
     events = [e for e in events if e.meta.get("source") != "nasdaq_lockup"
               or not any(same_event(e, official) for official in official_lockups)]
 
-    # A curated U.S. time can fall on the following Beijing day. Keep it
-    # through that day even when a refresh runs before the actual event.
-    def window_day(e: Event) -> dt.date:
-        return _d(e.meta.get("viewer_date") or e.date)
-
-    events = [e for e in events if today <= window_day(e) <= end]
-    events.sort(key=lambda e: (e.date, -e.importance, e.category))
+    # Use the original provider date for identity and ICS; use the event's
+    # end and local timezone to decide whether it still belongs on the site.
+    events = [e for e in events if not is_expired(e, now) and display_span(e)[0] <= end]
+    # A feed can switch to next quarter as soon as it reports. Don't drop
+    # an already-published overnight occurrence before its local date ends.
+    for old in previous:
+        if not (old.date < today.isoformat() and not is_expired(old, now)
+                and display_span(old)[0] <= end):
+            continue
+        if any(same_event(old, e) and abs((_d(old.date) - _d(e.date)).days) <= 7 for e in events):
+            continue
+        events.append(old)
+    events.sort(key=lambda e: (visible_day(e, today), e.date, -e.importance, e.category))
     events = track_events(events, previous, today)
 
     issuers = config.load_yaml(config.DATA_DIR / "issuer_watchlist.yaml").get("issuers", [])
@@ -332,7 +347,7 @@ def run(
                           len(config.load_companies()), len(issuers), conflicts)
 
     def days(e: Event) -> int:
-        return (window_day(e) - today).days
+        return (visible_day(e, today) - today).days
 
     this_week = [e for e in events if days(e) <= window_days]
     upcoming = [e for e in events if window_days < days(e) <= horizon_days]

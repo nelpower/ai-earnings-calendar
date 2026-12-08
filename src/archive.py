@@ -5,35 +5,65 @@ catalysts with the actual outcome — builds pattern recognition over time". Thi
 module gives that idea an actual mechanism:
 
 - Each pipeline run, events from the *previous* committed ``events.json`` whose
-  date has passed (date < today) are appended to an append-only JSONL file,
-  which the daily workflow commits alongside ``events.json``.
-- Earnings events get best-effort outcomes: actual vs estimated EPS (same
-  yfinance ``earnings_history`` API as fetch_earnings) plus closes around the
-  report. Because we usually don't know BMO/AMC, we store prev/on/next closes
-  and BOTH candidate reaction numbers — the analysis layer decides later.
+  local and display dates have passed are recorded in a JSONL file,
+  which the daily workflow commits alongside ``events.json``. Outcomes may be
+  filled in later, when the exact surrounding regular sessions have closed.
+- Earnings events get best-effort EPS and date-aligned regular-session closes.
+  Without verified release timing, both comparisons are explicitly hypothetical.
+  A sourced replay can select and label the actual timing.
 - Failures never block: an event with ``outcome: null`` still gets archived.
 """
 from __future__ import annotations
 
 import datetime as dt
 import json
+import math
+import os
+from functools import lru_cache
 import time
 from pathlib import Path
 
 from src import config
+from src.events_model import Event
+from src.event_window import is_expired, run_clock
 
 ARCHIVE_NAME = "archive.jsonl"
+OUTCOME_GRACE = dt.timedelta(minutes=15)
+RETRY_DAYS = 14
+
+
+@lru_cache(maxsize=1)
+def _market_calendar():
+    import exchange_calendars as xc
+
+    return xc.get_calendar("XNYS")
+
+
+def _outcome_sessions(event_date: dt.date, now: dt.datetime) -> dict[str, dt.date] | None:
+    """Only exact surrounding sessions, after the last has actually closed."""
+    cal = _market_calendar()
+    day = event_date.isoformat()
+    if cal.is_session(day):
+        labels = {"prev": cal.previous_session(day), "on": cal.date_to_session(day),
+                  "next": cal.next_session(day)}
+    else:
+        labels = {"prev": cal.date_to_session(day, direction="previous"),
+                  "next": cal.date_to_session(day, direction="next")}
+    if now < cal.session_close(labels["next"]).to_pydatetime() + OUTCOME_GRACE:
+        return None
+    return {key: value.date() for key, value in labels.items()}
 
 
 def _as_float(v):
     try:
         f = float(v)
-        return f if f == f else None    # NaN guard
+        return f if math.isfinite(f) else None
     except (TypeError, ValueError):
         return None
 
 
-def _earnings_outcome(ticker: str, event_date: dt.date) -> dict | None:
+def _earnings_outcome(ticker: str, event_date: dt.date,
+                      sessions: dict[str, dt.date]) -> dict | None:
     """Best-effort: actual-vs-estimate EPS + closes around the report date.
     Returns whatever it managed to fetch; None only if nothing at all."""
     out: dict = {}
@@ -48,7 +78,7 @@ def _earnings_outcome(ticker: str, event_date: dt.date) -> dict | None:
             eh = eh.sort_index()
             for idx, row in eh.iterrows():
                 d = dt.date.fromisoformat(str(idx)[:10])
-                if abs((d - event_date).days) <= 3:
+                if d == event_date:
                     out["eps_actual"] = _as_float(row.get("epsActual"))
                     out["eps_estimate"] = _as_float(row.get("epsEstimate"))
                     out["reported_date"] = str(idx)[:10]
@@ -56,97 +86,134 @@ def _earnings_outcome(ticker: str, event_date: dt.date) -> dict | None:
     except Exception as exc:  # noqa: BLE001
         print(f"[archive] {ticker}: eps lookup failed ({exc})")
     try:
-        hist = t.history(start=(event_date - dt.timedelta(days=7)).isoformat(),
-                         end=(event_date + dt.timedelta(days=6)).isoformat())
+        hist = t.history(start=sessions["prev"].isoformat(),
+                         end=(sessions["next"] + dt.timedelta(days=1)).isoformat(),
+                         auto_adjust=False, prepost=False)
         closes = {}
         for i, c in hist["Close"].items():
             f = _as_float(c)
-            if f is not None:
+            if f is not None and f > 0:
                 closes[dt.date.fromisoformat(str(i)[:10])] = round(f, 4)
-        before = [d for d in closes if d < event_date]
-        after = [d for d in closes if d > event_date]
-        pt = {}
-        if before:
-            b = max(before)
-            pt["prev"] = {"date": b.isoformat(), "close": closes[b]}
-        if event_date in closes:
-            pt["on"] = {"date": event_date.isoformat(), "close": closes[event_date]}
-        if after:
-            a = min(after)
-            pt["next"] = {"date": a.isoformat(), "close": closes[a]}
+        pt = {key: {"date": day.isoformat(), "close": closes[day]}
+              for key, day in sessions.items() if day in closes}
         if pt:
             out["closes"] = pt
-            # 盘后(AMC)财报的反应 = 当日收盘 -> 次日收盘;盘前(BMO) = 前日 -> 当日。
-            # 事件通常不带盘前盘后信息,两个口径都存,分析时再选。
-            if "on" in pt and "next" in pt:
-                out["reaction_pct_if_amc"] = round(
-                    (pt["next"]["close"] / pt["on"]["close"] - 1) * 100, 3)
-            if "prev" in pt and "on" in pt:
-                out["reaction_pct_if_bmo"] = round(
-                    (pt["on"]["close"] / pt["prev"]["close"] - 1) * 100, 3)
+            if len(pt) == len(sessions):
+                out.update(_reaction_fields(pt))
     except Exception as exc:  # noqa: BLE001
         print(f"[archive] {ticker}: price reaction failed ({exc})")
     return out or None
 
 
-def _archived_keys(path: Path) -> set[str]:
-    keys: set[str] = set()
-    if not path.exists():
-        return keys
-    for line in path.read_text(encoding="utf-8").splitlines():
-        try:
-            ev = json.loads(line).get("event", {})
-            keys.add(f"{ev.get('date')}|{ev.get('title')}")
-        except Exception:  # noqa: BLE001
+def _reaction_fields(closes: dict, release_session: str | None = None) -> dict:
+    """Separate hypothetical comparisons from a verified earnings reaction."""
+    windows = {"bmo": ("prev", "on"), "amc": ("on", "next")}
+    fields = {}
+    for session, (before, after) in windows.items():
+        if release_session is not None and release_session != session:
             continue
-    return keys
+        if before not in closes or after not in closes:
+            continue
+        previous = closes[before]
+        following = closes[after]
+        pct = round((following["close"] / previous["close"] - 1) * 100, 3)
+        fields[f"reaction_pct_if_{session}"] = pct
+        if release_session is not None:
+            fields["reaction_pct"] = pct
+            fields["reaction_window"] = {"from": previous["date"], "to": following["date"]}
+    return fields
+
+
+def _archive_key(event: dict) -> tuple:
+    return event.get("date"), event.get("title")
+
+
+def _fill_outcome(row: dict, now: dt.datetime) -> bool:
+    """Return true only when every required close is present and date-aligned."""
+    event = row["event"]
+    ticker = (event.get("meta") or {}).get("ticker") or next(iter(event.get("tickers", [])), "")
+    day = dt.date.fromisoformat(event["date"])
+    try:
+        sessions = _outcome_sessions(day, now)
+        if not sessions:
+            return False
+        outcome = _earnings_outcome(ticker, day, sessions)
+        if outcome:
+            row["outcome"] = outcome
+        closes = (outcome or {}).get("closes", {})
+        return all(closes.get(key, {}).get("date") == value.isoformat()
+                   for key, value in sessions.items())
+    except Exception as exc:  # one failed outcome cannot erase the rest of the archive
+        print(f"[archive] {ticker}: outcome unavailable ({type(exc).__name__})")
+        return False
 
 
 def archive_expired(today: dt.date,
                     outputs_dir: Path = config.OUTPUTS_DIR,
                     throttle: float = 0.0,
-                    fetch_outcomes: bool = True) -> int:
-    """Archive events from the previous ``events.json`` whose date has passed.
-    Must run BEFORE the pipeline overwrites ``events.json``. Returns the number
-    of newly archived events (already-archived date|title pairs are skipped)."""
+                    fetch_outcomes: bool = True,
+                    now: dt.datetime | None = None) -> int:
+    """Archive expired occurrences and retry recent outcomes after the next close.
+
+    The previous events snapshot must still be on disk when this runs. A row
+    can be archived before its post-event close is available, never with a live
+    session's quote. Retries update that same row rather than duplicating it.
+    """
+    now = run_clock(today, now)
     events_path = outputs_dir / config.EVENTS_JSON.name
-    if not events_path.exists():
-        return 0
-    try:
-        prev = json.loads(events_path.read_text(encoding="utf-8"))
-    except Exception:  # noqa: BLE001
-        return 0
-    cutoff = today.isoformat()
-    expired = [e for e in prev.get("events", [])
-               if e.get("date") and ((e.get("meta") or {}).get("viewer_date") or e["date"]) < cutoff]
-    if not expired:
-        return 0
-
     arch_path = outputs_dir / ARCHIVE_NAME
-    seen = _archived_keys(arch_path)
-    todo = [e for e in expired if f"{e['date']}|{e.get('title')}" not in seen]
+    lines = arch_path.read_text(encoding="utf-8").splitlines() if arch_path.exists() else []
+    original = list(lines)
+    seen = set()
+    pending = []
+    for index, line in enumerate(lines):
+        try:
+            row = json.loads(line)
+            event = row["event"]
+            seen.add(_archive_key(event))
+            if row.get("outcome_status") == "pending_completed_sessions":
+                pending.append((index, row))
+        except (ValueError, KeyError, TypeError, AttributeError):
+            continue
+    try:
+        previous = json.loads(events_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        previous = {}
 
-    lines = []
-    for i, e in enumerate(todo):
-        outcome = None
-        ticker = (e.get("meta") or {}).get("ticker")
+    count = 0
+    for e in previous.get("events", []):
+        key = _archive_key(e)
+        if key in seen or not is_expired(Event.from_dict(e), now):
+            continue
         meta = e.get("meta") or {}
         occurrence = ("cancelled" if meta.get("status") == "cancelled" else
                       "date_passed_unverified" if meta.get("date_confirmed") is False else
                       "scheduled_date_passed")
-        if fetch_outcomes and e.get("category") == "earnings" and ticker and occurrence != "cancelled":
-            try:
-                outcome = _earnings_outcome(ticker, dt.date.fromisoformat(e["date"]))
-            except Exception as exc:  # one failed outcome cannot erase the rest of the archive
-                print(f"[archive] {ticker}: outcome unavailable ({type(exc).__name__})")
-            if throttle and i < len(todo) - 1:
-                time.sleep(throttle)
-        lines.append(json.dumps(
-            {"archived_at": today.isoformat(), "event": e, "occurrence_status": occurrence, "outcome": outcome},
-            ensure_ascii=False))
-    if lines:
-        with arch_path.open("a", encoding="utf-8") as fh:
-            fh.write("\n".join(lines) + "\n")
-    print(f"[archive] {len(lines)} event(s) archived -> {arch_path.name}")
-    return len(lines)
+        row = {"archived_at": today.isoformat(), "event": e,
+               "occurrence_status": occurrence, "outcome": None}
+        if (fetch_outcomes and e.get("category") == "earnings" and occurrence != "cancelled"
+                and (meta.get("ticker") or e.get("tickers"))):
+            row["outcome_status"] = "pending_completed_sessions"
+            pending.append((len(lines), row))
+        lines.append(json.dumps(row, ensure_ascii=False))
+        seen.add(key)
+        count += 1
 
+    if fetch_outcomes:
+        for i, (index, row) in enumerate(pending):
+            day = dt.date.fromisoformat(row["event"]["date"])
+            if (today - day).days > RETRY_DAYS:
+                row["outcome_status"] = "missing_completed_sessions"
+            elif _fill_outcome(row, now):
+                row.pop("outcome_status")
+            lines[index] = json.dumps(row, ensure_ascii=False)
+            if throttle and i < len(pending) - 1:
+                time.sleep(throttle)
+
+    if lines != original:
+        tmp = arch_path.with_suffix(".jsonl.tmp")
+        tmp.write_text("\n".join(lines) + "\n", encoding="utf-8")
+        os.replace(tmp, arch_path)
+    if count:
+        print(f"[archive] {count} event(s) archived -> {arch_path.name}")
+    return count

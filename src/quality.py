@@ -10,6 +10,7 @@ from pathlib import Path
 
 from src import config
 from src.events_model import Event
+from src.event_window import is_expired
 from src.event_state import same_event
 
 BAD_STATUSES = {"failed", "invalid_schema"}
@@ -38,7 +39,8 @@ def source_key(event: Event) -> tuple[str, str]:
 
 
 def recover_failed(current: list[Event], previous: list[Event], sources: list[dict],
-                   today: dt.date, previous_day: str = "") -> list[Event]:
+                   today: dt.date, previous_day: str = "",
+                   now: dt.datetime | None = None) -> list[Event]:
     """Reuse only partitions explicitly reported failed; successful empties clear.
 
     A repeated outage never advances last_verified. The display-window filter
@@ -49,7 +51,7 @@ def recover_failed(current: list[Event], previous: list[Event], sources: list[di
     out = list(current)
     for event in previous:
         key = source_key(event)
-        if key not in failed or event.date < today.isoformat():
+        if key not in failed or (is_expired(event, now) if now else event.date < today.isoformat()):
             continue
         # A current official/backstop record can supersede a cached feed record
         # even when its date or title changed; pricing and listing stay distinct.

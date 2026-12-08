@@ -8,6 +8,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from src.config import SITE_DIR, today_local
+from src.event_window import visible_day
 from src.events_model import CATEGORIES, IMPORTANCE_ZH, Event
 
 DISCLAIMER = (
@@ -1004,7 +1005,7 @@ def _short_lead(e: Event) -> str:
 def _week_strip(events: list[Event], today: dt.date) -> str:
     by_day: dict[str, list[Event]] = defaultdict(list)
     for e in events:
-        by_day[e.date].append(e)
+        by_day[visible_day(e, today).isoformat()].append(e)
     tiles = []
     for offset in range(7):
         d = today + dt.timedelta(days=offset)
@@ -1114,7 +1115,7 @@ def _timeline(events: list[Event], today: dt.date) -> str:
         return '<div class="empty">该区间暂无事件。</div>'
     by_day: dict[str, list[Event]] = defaultdict(list)
     for e in events:
-        by_day[e.date].append(e)
+        by_day[visible_day(e, today).isoformat()].append(e)
     out = []
     for day in sorted(by_day):
         d = dt.date.fromisoformat(day)
