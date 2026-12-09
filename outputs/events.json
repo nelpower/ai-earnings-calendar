@@ -470,7 +470,7 @@
       "title": "Full Committee Hearing: Oversight of U.S. Export Controls",
       "importance": 3,
       "end_date": "",
-      "time_et": "10:00",
+      "time_et": "09:00",
       "tickers": [],
       "watch": "官方活动日程；关注议程、披露与后续安排，临近活动请复核来源。",
       "source_url": "https://www.banking.senate.gov/hearings/oversight-of-us-export-controls",
@@ -484,7 +484,7 @@
         "matched_issuers": [],
         "identity_generated": false,
         "ics_uid": "official-94cfba41bbff2761a535@ai-earnings-calendar",
-        "revision": 0,
+        "revision": 1,
         "modified_on": "2026-12-09"
       }
     },
