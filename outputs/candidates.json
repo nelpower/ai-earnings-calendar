@@ -31,8 +31,8 @@
         "meta"
       ],
       "review_status": "needs_review",
-      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。",
-      "content_hash": "d87b24a4d7c6cd7420d2"
+      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
+      "content_hash": "36920f2d7c3f282f2232"
     },
     {
       "id": "official-fd4e4b2ac67cbbe55078",
@@ -46,8 +46,8 @@
       "last_seen": "2026-12-10",
       "matched_issuers": [],
       "review_status": "needs_review",
-      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。",
-      "content_hash": "13427070be95ad368dcc"
+      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
+      "content_hash": "c179998dee704ae95db4"
     },
     {
       "id": "official-fd109fdc361c3cd3d582",
@@ -333,6 +333,22 @@
       "last_seen": "2026-12-10",
       "matched_issuers": [
         "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-cf030aa2cfc262793e89",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "matched_issuers": [
+        "openai"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
