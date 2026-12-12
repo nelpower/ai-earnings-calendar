@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-11",
+  "checked_on": "2026-12-12",
   "candidates": [
     {
       "id": "official-fe60ee37811638a261d1",
@@ -10,7 +10,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -26,7 +26,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "meta"
       ],
@@ -43,11 +43,11 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [],
       "review_status": "needs_review",
-      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。",
-      "content_hash": "246986d7f68245a6eb7c"
+      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
+      "content_hash": "d1c39f369f26a6dc63bd"
     },
     {
       "id": "official-fd109fdc361c3cd3d582",
@@ -58,7 +58,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -74,7 +74,7 @@
       "priority": 3,
       "published_date": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -90,7 +90,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -106,7 +106,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -122,7 +122,7 @@
       "priority": 3,
       "published_date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -138,7 +138,7 @@
       "priority": 3,
       "published_date": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -154,9 +154,25 @@
       "priority": 3,
       "published_date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-e81222d1930030d56abf",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "openai"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -170,7 +186,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -186,7 +202,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -202,7 +218,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -218,7 +234,7 @@
       "priority": 3,
       "published_date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -234,7 +250,7 @@
       "priority": 3,
       "published_date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -250,7 +266,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -266,7 +282,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -282,7 +298,7 @@
       "priority": 3,
       "published_date": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -298,7 +314,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -314,7 +330,7 @@
       "priority": 3,
       "published_date": "2026-12-10",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -330,7 +346,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -346,7 +362,23 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-c530ccf1893932c2fbed",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -362,7 +394,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -378,7 +410,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -394,7 +426,7 @@
       "priority": 3,
       "published_date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -410,7 +442,7 @@
       "priority": 3,
       "published_date": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -424,7 +456,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -440,7 +472,7 @@
       "priority": 3,
       "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -456,7 +488,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic",
         "openai"
@@ -473,7 +505,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -489,7 +521,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -505,23 +537,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-b0b0d8a03e09294cc39e",
-      "title": "Momentic builds software tests that adapt as products change",
-      "url": "https://openai.com/business/customer-stories/momentic",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-02",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -537,7 +553,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -553,7 +569,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -569,7 +585,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -585,7 +601,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -601,7 +617,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -617,7 +633,7 @@
       "priority": 3,
       "published_date": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -633,7 +649,7 @@
       "priority": 3,
       "published_date": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -649,7 +665,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -665,7 +681,7 @@
       "priority": 3,
       "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -681,7 +697,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -697,7 +713,7 @@
       "priority": 3,
       "published_date": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -713,7 +729,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -729,7 +745,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -745,7 +761,7 @@
       "priority": 3,
       "published_date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -761,7 +777,7 @@
       "priority": 3,
       "published_date": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -777,7 +793,7 @@
       "priority": 3,
       "published_date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -793,7 +809,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -809,7 +825,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -825,7 +841,7 @@
       "priority": 3,
       "published_date": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -839,7 +855,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -855,7 +871,7 @@
       "priority": 3,
       "published_date": "2026-11-23",
       "first_seen": "2026-11-24",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -871,7 +887,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "alphabet",
         "amazon",
@@ -893,7 +909,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -909,7 +925,7 @@
       "priority": 3,
       "published_date": "2026-12-05",
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic",
         "openai"
@@ -926,7 +942,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -942,7 +958,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic",
         "openai"
@@ -959,7 +975,7 @@
       "priority": 3,
       "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -975,7 +991,7 @@
       "priority": 3,
       "published_date": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -991,7 +1007,7 @@
       "priority": 3,
       "published_date": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -1007,7 +1023,7 @@
       "priority": 3,
       "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -1023,7 +1039,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1039,7 +1055,7 @@
       "priority": 3,
       "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1055,7 +1071,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "amazon",
         "nvidia"
@@ -1072,7 +1088,7 @@
       "priority": 3,
       "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1088,7 +1104,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -1104,7 +1120,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -1120,7 +1136,7 @@
       "priority": 3,
       "published_date": "2026-12-10",
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -1136,7 +1152,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -1152,7 +1168,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "anthropic"
       ],
@@ -1168,7 +1184,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1184,7 +1200,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia",
         "spacex"
@@ -1201,7 +1217,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "openai"
       ],
@@ -1217,7 +1233,7 @@
       "priority": 3,
       "published_date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1233,9 +1249,234 @@
       "priority": 3,
       "published_date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "matched_issuers": [
         "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-0570db0b3beb70ac2e0f",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-02aec8b53abe4b2322f6",
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-01df601e34740c0609b7",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-fcb9e77270940ced63a1",
+      "title": "AMD to Report Fiscal Third Quarter 2026 Financial Results",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-10-06",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-df5bb517e16f336f845e",
+      "title": "AMD Completes Acquisition of World Labs",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-11-16",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-a763319f57e7309eed5e",
+      "title": "AMD and Meta Advance Strategic Partnership to Power Meta’s Superintelligence Infrastructure",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-10-27",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "amd",
+        "meta"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-7d988c0051d271f6e7dc",
+      "title": "AMD EPYC Expands Its Leadership at the Foundation of AI",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1304/amd-epyc-expands-its-leadership-at-the-foundation-of-ai",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-11-09",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-761f4df0826de6447655",
+      "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-50e36827f339577a87ad",
+      "title": "AMD Reports Third Quarter 2026 Financial Results",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-11-03",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-2c177b9d21085eb9c728",
+      "title": "AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-11-10",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-242544bd95e06fcb6952",
+      "title": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-11-16",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-19ec3b8be29075a9e179",
+      "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-013238a25b04ff0a4da6",
+      "title": "Introducing AMD Helion, Agentic AI Compute at Rack Scale",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-10-12",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-12",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-b0b0d8a03e09294cc39e",
+      "title": "Momentic builds software tests that adapt as products change",
+      "url": "https://openai.com/business/customer-stories/momentic",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-11",
+      "matched_issuers": [
+        "openai"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -1253,215 +1494,6 @@
       "matched_issuers": [
         "amazon",
         "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-0570db0b3beb70ac2e0f",
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-02",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-02aec8b53abe4b2322f6",
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-02",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-01df601e34740c0609b7",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-03",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-fcb9e77270940ced63a1",
-      "title": "AMD to Report Fiscal Third Quarter 2026 Financial Results",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-10-06",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-df5bb517e16f336f845e",
-      "title": "AMD Completes Acquisition of World Labs",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-11-16",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-a763319f57e7309eed5e",
-      "title": "AMD and Meta Advance Strategic Partnership to Power Meta’s Superintelligence Infrastructure",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-10-27",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "amd",
-        "meta"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-7d988c0051d271f6e7dc",
-      "title": "AMD EPYC Expands Its Leadership at the Foundation of AI",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1304/amd-epyc-expands-its-leadership-at-the-foundation-of-ai",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-11-09",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-761f4df0826de6447655",
-      "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-12-02",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-50e36827f339577a87ad",
-      "title": "AMD Reports Third Quarter 2026 Financial Results",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-11-03",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-2c177b9d21085eb9c728",
-      "title": "AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-11-10",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-242544bd95e06fcb6952",
-      "title": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-11-16",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-19ec3b8be29075a9e179",
-      "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-12-08",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-013238a25b04ff0a4da6",
-      "title": "Introducing AMD Helion, Agentic AI Compute at Rack Scale",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-10-12",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-11",
-      "matched_issuers": [
-        "amd"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
