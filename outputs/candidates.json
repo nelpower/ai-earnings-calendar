@@ -46,8 +46,8 @@
       "last_seen": "2026-12-16",
       "matched_issuers": [],
       "review_status": "needs_review",
-      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。",
-      "content_hash": "1218a449f44bd2e19c8d"
+      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
+      "content_hash": "cab018fce1b5d091124b"
     },
     {
       "id": "official-fd109fdc361c3cd3d582",
@@ -94,6 +94,20 @@
       "matched_issuers": [
         "nvidia"
       ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-f0775adefa7bf734ae56",
+      "title": "Moolenaar: Commerce Department Should Build on Remote Access Rule to Counter the CCP’s Efforts to Access Restricted Chips",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-commerce-department-should-build-on-remote-access-rule-to-counter-the-ccp-s-efforts-to-access-restricted-chips",
+      "source_id": "house_china_select",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "matched_issuers": [],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
@@ -1230,6 +1244,22 @@
       "last_seen": "2026-12-16",
       "matched_issuers": [
         "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-18c4d44b746c5f8c7875",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "matched_issuers": [
+        "anthropic"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
