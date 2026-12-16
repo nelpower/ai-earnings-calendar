@@ -527,6 +527,22 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
+      "id": "official-b9e09e746230010f2793",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-16",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
       "id": "official-b84e219ff43e3a585809",
       "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
       "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
