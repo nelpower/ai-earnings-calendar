@@ -3,47 +3,6 @@
   "today": "2026-12-17",
   "events": [
     {
-      "date": "2026-12-16",
-      "category": "earnings",
-      "title": "Jabil 财报",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "JBL"
-      ],
-      "watch": "AI 服务器订单与收入、电力/散热需求",
-      "source_url": "https://finance.yahoo.com/quote/JBL",
-      "meta": {
-        "source": "earnings",
-        "source_partition": "JBL",
-        "last_verified": "2026-12-17",
-        "ticker": "JBL",
-        "subsector": "Servers / power / cooling",
-        "date_confirmed": true,
-        "eps_estimate": 3.81606,
-        "revenue_estimate": 10696843170.0,
-        "revenue_currency": "USD",
-        "last_quarter": "2026-11-30",
-        "last_eps_actual": 4.96,
-        "last_eps_estimate": 4.05397,
-        "date_source_type": "earnings",
-        "date_source": "https://finance.yahoo.com/quote/JBL",
-        "date_source_partition": "JBL",
-        "date_last_verified": "2026-12-17",
-        "date_source_stale": false,
-        "estimates_source_type": "earnings",
-        "estimates_source_partition": "JBL",
-        "estimates_last_verified": "2026-12-17",
-        "estimates_stale": false,
-        "event_id": "23926140d9d71fbf0e1c00aa",
-        "identity_generated": true,
-        "ics_uid": "23926140d9d71fbf0e1c00aa@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-11-16"
-      }
-    },
-    {
       "date": "2026-12-17",
       "category": "conference",
       "title": "NewStreet Big Idea Series",
