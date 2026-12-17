@@ -925,6 +925,20 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
+      "id": "official-503f3402fc5179745386",
+      "title": "Moolenaar: Data-Labelling Companies Jeopardize America's Competitive Advantage in AI Race",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-data-labelling-companies-jeopardize-america-s-competitive-advantage-in-ai-race",
+      "source_id": "house_china_select",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "matched_issuers": [],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
       "id": "official-4e8d7ac29fe69b03c9dc",
       "title": "How Meesho lets AI clear low-risk pull requests",
       "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
