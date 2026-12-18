@@ -46,7 +46,7 @@
       "last_seen": "2026-12-19",
       "matched_issuers": [],
       "review_status": "needs_review",
-      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
+      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。",
       "content_hash": "dfa2d3758350a12c21d4"
     },
     {
@@ -363,6 +363,22 @@
       "last_seen": "2026-12-19",
       "matched_issuers": [
         "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-cafa28babd98a68fd2cb",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "url": "https://openai.com/business/customer-stories/qodo",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -1034,6 +1050,22 @@
       "last_seen": "2026-12-19",
       "matched_issuers": [
         "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-30bc467cf00aa22895aa",
+      "title": "From better models to faster inference with Etched",
+      "url": "https://openai.com/index/faster-inference-with-etched",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
