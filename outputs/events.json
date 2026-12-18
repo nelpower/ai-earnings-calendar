@@ -3,103 +3,6 @@
   "today": "2026-12-18",
   "events": [
     {
-      "date": "2026-12-17",
-      "category": "conference",
-      "title": "NewStreet Big Idea Series",
-      "importance": 3,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "NVDA"
-      ],
-      "watch": "官方活动日程；关注议程、披露与后续安排，临近活动请复核来源。",
-      "source_url": "https://investor.nvidia.com/events-and-presentations/events-and-presentations/event-details/2026/NewStreet-Big-Idea-Series-2026-2I0MrE6e3l/default.aspx",
-      "meta": {
-        "event_id": "official-d1f0229edad4bc69a461",
-        "source": "official_discovery",
-        "source_partition": "nvidia_events",
-        "date_confirmed": true,
-        "last_verified": "2026-12-17",
-        "status": "confirmed",
-        "matched_issuers": [
-          "nvidia"
-        ],
-        "identity_generated": false,
-        "ics_uid": "official-d1f0229edad4bc69a461@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-17"
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "category": "earnings",
-      "title": "Micron Technology 财报",
-      "importance": 3,
-      "end_date": "",
-      "time_et": "",
-      "tickers": [
-        "MU"
-      ],
-      "watch": "AI 芯片收入、数据中心需求、custom ASIC、下季指引",
-      "source_url": "https://finance.yahoo.com/quote/MU",
-      "meta": {
-        "source": "earnings",
-        "source_partition": "MU",
-        "last_verified": "2026-12-18",
-        "ticker": "MU",
-        "subsector": "AI semiconductors",
-        "date_confirmed": true,
-        "eps_estimate": 42.24722,
-        "revenue_estimate": 67380466420.0,
-        "revenue_currency": "USD",
-        "last_quarter": "2026-11-30",
-        "last_eps_actual": 39.93,
-        "last_eps_estimate": 38.44403,
-        "date_source_type": "earnings",
-        "date_source": "https://finance.yahoo.com/quote/MU",
-        "date_source_partition": "MU",
-        "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
-        "estimates_source_type": "earnings",
-        "estimates_source_partition": "MU",
-        "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
-        "event_id": "8e91ae8a50a0a827da4af55f",
-        "identity_generated": true,
-        "ics_uid": "2026-12-23-earnings-09744af722@ai-earnings-calendar",
-        "revision": 1,
-        "modified_on": "2026-11-20",
-        "original_proposed_date": "2026-12-23",
-        "previous_date": "2026-12-23"
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "category": "policy",
-      "title": "Full Committee Hearing: Oversight of U.S. Export Controls",
-      "importance": 3,
-      "end_date": "",
-      "time_et": "09:00",
-      "tickers": [],
-      "watch": "官方活动日程；关注议程、披露与后续安排，临近活动请复核来源。",
-      "source_url": "https://www.banking.senate.gov/hearings/oversight-of-us-export-controls",
-      "meta": {
-        "event_id": "official-94cfba41bbff2761a535",
-        "source": "official_discovery",
-        "source_partition": "senate_banking_hearings",
-        "date_confirmed": true,
-        "last_verified": "2026-12-09",
-        "status": "confirmed",
-        "matched_issuers": [],
-        "identity_generated": false,
-        "ics_uid": "official-94cfba41bbff2761a535@ai-earnings-calendar",
-        "revision": 2,
-        "modified_on": "2026-12-10",
-        "source_stale": true,
-        "stale_since": "2026-12-10"
-      }
-    },
-    {
       "date": "2026-12-18",
       "category": "options",
       "title": "期权四巫日 (季度衍生品到期)",
@@ -202,16 +105,18 @@
         "date_source": "https://finance.yahoo.com/quote/APLD",
         "date_source_partition": "APLD",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "APLD",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "9fc55b12cee6cd6756ae6fd3",
         "identity_generated": true,
         "ics_uid": "9fc55b12cee6cd6756ae6fd3@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-11-22"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -263,16 +168,18 @@
         "date_source": "https://finance.yahoo.com/quote/TSM",
         "date_source_partition": "TSM",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "TSM",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "e3d75ffb24e9704f5ad78d50",
         "identity_generated": true,
         "ics_uid": "e3d75ffb24e9704f5ad78d50@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-11-30"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -322,16 +229,18 @@
         "date_source": "https://finance.yahoo.com/quote/TEL",
         "date_source_partition": "TEL",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "TEL",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "1ad8507c21d0c052e6f6b932",
         "identity_generated": true,
         "ics_uid": "1ad8507c21d0c052e6f6b932@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-06"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -363,16 +272,18 @@
         "date_source": "https://finance.yahoo.com/quote/TXN",
         "date_source_partition": "TXN",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "TXN",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "cc0884cb89eb5d5e6c85070b",
         "identity_generated": true,
         "ics_uid": "cc0884cb89eb5d5e6c85070b@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-12"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -404,16 +315,18 @@
         "date_source": "https://finance.yahoo.com/quote/GLW",
         "date_source_partition": "GLW",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "GLW",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "5970be3d60900f64a4635b2a",
         "identity_generated": true,
         "ics_uid": "5970be3d60900f64a4635b2a@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-12"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -445,16 +358,18 @@
         "date_source": "https://finance.yahoo.com/quote/STX",
         "date_source_partition": "STX",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "STX",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "a26b1322ff342a69922792cf",
         "identity_generated": true,
         "ics_uid": "a26b1322ff342a69922792cf@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-12"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -486,16 +401,18 @@
         "date_source": "https://finance.yahoo.com/quote/CVLT",
         "date_source_partition": "CVLT",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "CVLT",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "280b18eda925eaa182f71b33",
         "identity_generated": true,
         "ics_uid": "280b18eda925eaa182f71b33@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-12"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -527,16 +444,18 @@
         "date_source": "https://finance.yahoo.com/quote/UMC",
         "date_source_partition": "UMC",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "UMC",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "de6ecf1798ad6f4e64c024b4",
         "identity_generated": true,
         "ics_uid": "de6ecf1798ad6f4e64c024b4@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -568,16 +487,18 @@
         "date_source": "https://finance.yahoo.com/quote/ASML",
         "date_source_partition": "ASML",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "ASML",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "b05c5f48f8f33fce8e1ce782",
         "identity_generated": true,
         "ics_uid": "b05c5f48f8f33fce8e1ce782@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -609,16 +530,18 @@
         "date_source": "https://finance.yahoo.com/quote/LRCX",
         "date_source_partition": "LRCX",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "LRCX",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "646517c79589c2e877dfd63f",
         "identity_generated": true,
         "ics_uid": "646517c79589c2e877dfd63f@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -650,16 +573,18 @@
         "date_source": "https://finance.yahoo.com/quote/TER",
         "date_source_partition": "TER",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "TER",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "18fb7ce8ad7a541999524ffd",
         "identity_generated": true,
         "ics_uid": "18fb7ce8ad7a541999524ffd@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -691,16 +616,18 @@
         "date_source": "https://finance.yahoo.com/quote/MSFT",
         "date_source_partition": "MSFT",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "MSFT",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "b0ce0a8d9d2b563ced8c563d",
         "identity_generated": true,
         "ics_uid": "b0ce0a8d9d2b563ced8c563d@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -732,16 +659,18 @@
         "date_source": "https://finance.yahoo.com/quote/META",
         "date_source_partition": "META",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "META",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "a72906e14260af2b20ea3ac8",
         "identity_generated": true,
         "ics_uid": "a72906e14260af2b20ea3ac8@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -773,16 +702,18 @@
         "date_source": "https://finance.yahoo.com/quote/IBM",
         "date_source_partition": "IBM",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "IBM",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "ce0e9df46ed86719993e2cad",
         "identity_generated": true,
         "ics_uid": "ce0e9df46ed86719993e2cad@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -814,16 +745,18 @@
         "date_source": "https://finance.yahoo.com/quote/APH",
         "date_source_partition": "APH",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "APH",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "2c31bbbb1568fdf4307aeb77",
         "identity_generated": true,
         "ics_uid": "2c31bbbb1568fdf4307aeb77@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -855,16 +788,18 @@
         "date_source": "https://finance.yahoo.com/quote/GEV",
         "date_source_partition": "GEV",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "GEV",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "564e22e4b913e378e7ce70e5",
         "identity_generated": true,
         "ics_uid": "564e22e4b913e378e7ce70e5@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -896,16 +831,18 @@
         "date_source": "https://finance.yahoo.com/quote/NOW",
         "date_source_partition": "NOW",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "NOW",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "ff3d2db2476a4bdd2c51fb57",
         "identity_generated": true,
         "ics_uid": "ff3d2db2476a4bdd2c51fb57@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -937,16 +874,18 @@
         "date_source": "https://finance.yahoo.com/quote/TSLA",
         "date_source_partition": "TSLA",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "TSLA",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "0ef901c3173986ca18b12044",
         "identity_generated": true,
         "ics_uid": "0ef901c3173986ca18b12044@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -978,16 +917,18 @@
         "date_source": "https://finance.yahoo.com/quote/CLS",
         "date_source_partition": "CLS",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "CLS",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "571dc0203b18e65f67b1f588",
         "identity_generated": true,
         "ics_uid": "571dc0203b18e65f67b1f588@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1019,16 +960,18 @@
         "date_source": "https://finance.yahoo.com/quote/FLEX",
         "date_source_partition": "FLEX",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "FLEX",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "3c5bd45be02d470ec31cec94",
         "identity_generated": true,
         "ics_uid": "3c5bd45be02d470ec31cec94@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-13"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1060,16 +1003,18 @@
         "date_source": "https://finance.yahoo.com/quote/INTC",
         "date_source_partition": "INTC",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "INTC",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "df25bfae24aafdc775fe9799",
         "identity_generated": true,
         "ics_uid": "df25bfae24aafdc775fe9799@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-14"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1101,16 +1046,18 @@
         "date_source": "https://finance.yahoo.com/quote/KLAC",
         "date_source_partition": "KLAC",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "KLAC",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "ffbcb61371b29b12da0f6cee",
         "identity_generated": true,
         "ics_uid": "ffbcb61371b29b12da0f6cee@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-14"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1142,16 +1089,18 @@
         "date_source": "https://finance.yahoo.com/quote/STM",
         "date_source_partition": "STM",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "STM",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "db1e9a7ec33158822b7d92be",
         "identity_generated": true,
         "ics_uid": "db1e9a7ec33158822b7d92be@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-14"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1183,16 +1132,18 @@
         "date_source": "https://finance.yahoo.com/quote/NOK",
         "date_source_partition": "NOK",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "NOK",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "bced6ae3b7e5ebb4f3036094",
         "identity_generated": true,
         "ics_uid": "bced6ae3b7e5ebb4f3036094@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-14"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1224,16 +1175,18 @@
         "date_source": "https://finance.yahoo.com/quote/WDC",
         "date_source_partition": "WDC",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "WDC",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "622aa352082c185727fa5bff",
         "identity_generated": true,
         "ics_uid": "622aa352082c185727fa5bff@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-14"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1265,16 +1218,18 @@
         "date_source": "https://finance.yahoo.com/quote/AAPL",
         "date_source_partition": "AAPL",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "AAPL",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "5f9e62804c0160210f4ebfc3",
         "identity_generated": true,
         "ics_uid": "5f9e62804c0160210f4ebfc3@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-14"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1306,16 +1261,18 @@
         "date_source": "https://finance.yahoo.com/quote/TT",
         "date_source_partition": "TT",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "TT",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "0718862f754e427ec706111a",
         "identity_generated": true,
         "ics_uid": "0718862f754e427ec706111a@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-14"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1347,16 +1304,18 @@
         "date_source": "https://finance.yahoo.com/quote/SAP",
         "date_source_partition": "SAP",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "SAP",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "aef209d1ecc0439f70a39160",
         "identity_generated": true,
         "ics_uid": "aef209d1ecc0439f70a39160@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-14"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1388,16 +1347,18 @@
         "date_source": "https://finance.yahoo.com/quote/MBLY",
         "date_source_partition": "MBLY",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "MBLY",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "3426ab71ef32a0143e20bbad",
         "identity_generated": true,
         "ics_uid": "3426ab71ef32a0143e20bbad@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-14"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1429,16 +1390,18 @@
         "date_source": "https://finance.yahoo.com/quote/RMBS",
         "date_source_partition": "RMBS",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "RMBS",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "75349e518d79fd14a0bc1a3e",
         "identity_generated": true,
         "ics_uid": "75349e518d79fd14a0bc1a3e@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-18"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1470,16 +1433,18 @@
         "date_source": "https://finance.yahoo.com/quote/FN",
         "date_source_partition": "FN",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "FN",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "a13ba6a653127704c83edbc2",
         "identity_generated": true,
         "ics_uid": "a13ba6a653127704c83edbc2@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-18"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1511,16 +1476,18 @@
         "date_source": "https://finance.yahoo.com/quote/NXPI",
         "date_source_partition": "NXPI",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "NXPI",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "0e8ca9794400b672d2492ba0",
         "identity_generated": true,
         "ics_uid": "0e8ca9794400b672d2492ba0@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-18"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1552,16 +1519,18 @@
         "date_source": "https://finance.yahoo.com/quote/PLTR",
         "date_source_partition": "PLTR",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "PLTR",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "28c3914f0f6719a58cb5b33b",
         "identity_generated": true,
         "ics_uid": "28c3914f0f6719a58cb5b33b@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-18"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1593,16 +1562,18 @@
         "date_source": "https://finance.yahoo.com/quote/SANM",
         "date_source_partition": "SANM",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "SANM",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "e2a1f800285c77543194a7e3",
         "identity_generated": true,
         "ics_uid": "e2a1f800285c77543194a7e3@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-18"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
@@ -1634,16 +1605,18 @@
         "date_source": "https://finance.yahoo.com/quote/SYM",
         "date_source_partition": "SYM",
         "date_last_verified": "2026-12-18",
-        "date_source_stale": false,
+        "date_source_stale": true,
         "estimates_source_type": "earnings",
         "estimates_source_partition": "SYM",
         "estimates_last_verified": "2026-12-18",
-        "estimates_stale": false,
+        "estimates_stale": true,
         "event_id": "90f680fcf43c68a8c2f52994",
         "identity_generated": true,
         "ics_uid": "90f680fcf43c68a8c2f52994@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-12-18"
+        "revision": 1,
+        "modified_on": "2026-12-18",
+        "source_stale": true,
+        "stale_since": "2026-12-18"
       }
     },
     {
