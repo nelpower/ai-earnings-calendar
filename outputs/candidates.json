@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-18",
+  "checked_on": "2026-12-19",
   "candidates": [
     {
       "id": "official-fe60ee37811638a261d1",
@@ -10,7 +10,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "nvidia"
       ],
@@ -26,7 +26,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "meta"
       ],
@@ -43,11 +43,11 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [],
       "review_status": "needs_review",
       "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
-      "content_hash": "90de614d8de981fdc99b"
+      "content_hash": "dfa2d3758350a12c21d4"
     },
     {
       "id": "official-fd109fdc361c3cd3d582",
@@ -58,7 +58,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "anthropic"
       ],
@@ -74,7 +74,7 @@
       "priority": 3,
       "published_date": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "nvidia"
       ],
@@ -90,7 +90,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "nvidia"
       ],
@@ -106,7 +106,7 @@
       "priority": 3,
       "published_date": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -120,7 +120,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "anthropic"
       ],
@@ -136,7 +136,7 @@
       "priority": 3,
       "published_date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "nvidia"
       ],
@@ -152,7 +152,7 @@
       "priority": 3,
       "published_date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "nvidia"
       ],
@@ -168,7 +168,7 @@
       "priority": 3,
       "published_date": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "openai"
       ],
@@ -184,7 +184,7 @@
       "priority": 3,
       "published_date": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "openai"
       ],
@@ -200,7 +200,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "anthropic"
       ],
@@ -216,7 +216,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "anthropic"
       ],
@@ -232,25 +232,9 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-df089297531bee7d2d1d",
-      "title": "Chairmen Moolenaar and Mast Release Complete Transcript of Jensen Huang Transcribed Interview",
-      "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview",
-      "source_id": "house_china_select",
-      "category": "policy",
-      "priority": 3,
-      "published_date": "2026-12-04",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -264,7 +248,23 @@
       "priority": 3,
       "published_date": "2026-12-14",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-d83a856607b58afde171",
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "openai"
       ],
@@ -280,7 +280,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "matched_issuers": [
         "nvidia"
       ],
@@ -296,6 +296,1111 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-cf43bdf1328935a67eb6",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
+      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-cf141fdc12f8c7b19cbc",
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-cf030aa2cfc262793e89",
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-ce196ca9fba47cb74cfc",
+      "title": "Partnerships",
+      "url": "https://www.anthropic.com/news/partnerships",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-c530ccf1893932c2fbed",
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-11",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-c4a1f46e5a98744a7c57",
+      "title": "Introducing the Anthropic Cyber Mission",
+      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-c3f9aa1e97f35f2465d0",
+      "title": "An update on independent evaluators",
+      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-c1161beae27cd07e090f",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
+      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-bf8ca1f193d0a6c2772a",
+      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-be7dd943d58146611d41",
+      "title": "How teams across MIXI build software with Codex",
+      "url": "https://openai.com/business/customer-stories/mixi-codex",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-bdc7b775ab8d2106278d",
+      "title": "Donating Agent Skills to the Agentic AI Foundation",
+      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic",
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-b9e09e746230010f2793",
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-b84e219ff43e3a585809",
+      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
+      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-ad577cc4d385593cb7c0",
+      "title": "Preparing for the 2026 US midterms",
+      "url": "https://www.anthropic.com/news/2026-us-midterms",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-a9e79e8ade0e86345d99",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-a8722a209a0e9f01b5ea",
+      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-a58b563236f7ed13b40d",
+      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-a0595c813318ccae8c08",
+      "title": "Investing in the public benefit",
+      "url": "https://www.anthropic.com/news/public-benefit-fund",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-a0301e55837439a5c8d3",
+      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-9a064d95901e645ea065",
+      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/s1-sec",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-974ad9b2839a5e5f6e74",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-97161381e48e03ce8156",
+      "title": "ICYMI: Moolenaar Discusses the Future of the Select Committee, and NVIDIA, on School of War Podcast",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/icymi-moolenaar-discusses-the-future-of-the-select-committee-and-nvidia-on-school-of-war-podcast",
+      "source_id": "house_china_select",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-9439dd70b084efa2729a",
+      "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
+      "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-88f5bfc0a828ea1a25fb",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-88ab0d834e140996004a",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-88243b2551bd3a7bd598",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-87588e29dd0215bb9508",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-8613b98d30c20058ed6a",
+      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-84757a8b6e04ab0dc5be",
+      "title": "Anthropic launches roadshow for proposed initial public offering",
+      "url": "https://www.anthropic.com/news/roadshow-launch",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-753f06bdc4db4339fd31",
+      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
+      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-6d06dba83f891210d944",
+      "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
+      "source_id": "house_foreign_affairs",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-6950f6169e819866442d",
+      "title": "Open call for guest investigators in the life sciences",
+      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-671d8896aef41cdef608",
+      "title": "South and Central Asia Subcommittee Chairman Huizenga Delivers Opening Statement at Hearing on The Rise of Robotics: The Next Front in the AI Arms Race",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/south-and-central-asia-subcommittee-chairman-huizenga-delivers-opening-statement-at-hearing-on-the-rise-of-robotics-the-next-front-in-the-ai-arms-race",
+      "source_id": "house_foreign_affairs",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-09",
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-620dd4cd8a62a45fc010",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-16",
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-59a3bc9939b05d6be576",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-18",
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-550f4d88633d42452645",
+      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
+      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-5410625b4f9dcddccce5",
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-503f3402fc5179745386",
+      "title": "Moolenaar: Data-Labelling Companies Jeopardize America's Competitive Advantage in AI Race",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-data-labelling-companies-jeopardize-america-s-competitive-advantage-in-ai-race",
+      "source_id": "house_china_select",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-17",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-4e8d7ac29fe69b03c9dc",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-4e66a7e453a3193bb5cb",
+      "title": "2026 Usage Policy update",
+      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-4e15380ee7ce05b52ce0",
+      "title": "The judgement bubble",
+      "url": "https://openai.com/index/the-judgement-bubble",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-15",
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-4dc1b7a8c0508de0bbda",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic",
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-41662e5aecd5b067d63c",
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-3a9595ec72d2a84a6388",
+      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-38c35aacca94d0ae047f",
+      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amazon",
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-3536a8cadcdfd28c9258",
+      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-297804c941d40c1c012f",
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "url": "https://openai.com/index/enterprise-ai-in-2027",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-15",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-262bf506e3e1dae9622e",
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-10",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-252684366be4bd9dc11d",
+      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
+      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-241a0eb7150b75c2c4dd",
+      "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
+      "url": "https://www.anthropic.com/news/singapore-office-opening",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-208b3a1dea49e9e64901",
+      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-1f282b975e7eca9219ac",
+      "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
+      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-01",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia",
+        "spacex"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-1db277e961ee58c48959",
+      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
+      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-07",
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-18c4d44b746c5f8c7875",
+      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "source_id": "anthropic_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "anthropic"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-07658956d3a447949aaa",
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-062ab09e0119b326dbd6",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "source_id": "openai_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-14",
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "openai"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-0570db0b3beb70ac2e0f",
+      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
+      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-01df601e34740c0609b7",
+      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
+      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
+      "source_id": "nvidia_news",
+      "category": "conference",
+      "priority": 3,
+      "published_date": "2026-12-03",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "nvidia"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-fcb9e77270940ced63a1",
+      "title": "AMD to Report Fiscal Third Quarter 2026 Financial Results",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-10-06",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-df5bb517e16f336f845e",
+      "title": "AMD Completes Acquisition of World Labs",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-11-16",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-a763319f57e7309eed5e",
+      "title": "AMD and Meta Advance Strategic Partnership to Power Meta’s Superintelligence Infrastructure",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-10-27",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amd",
+        "meta"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-7d988c0051d271f6e7dc",
+      "title": "AMD EPYC Expands Its Leadership at the Foundation of AI",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1304/amd-epyc-expands-its-leadership-at-the-foundation-of-ai",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-11-09",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-761f4df0826de6447655",
+      "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-12-02",
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-50e36827f339577a87ad",
+      "title": "AMD Reports Third Quarter 2026 Financial Results",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-11-03",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-2c177b9d21085eb9c728",
+      "title": "AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-11-10",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-242544bd95e06fcb6952",
+      "title": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-11-16",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-19ec3b8be29075a9e179",
+      "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-12-08",
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-013238a25b04ff0a4da6",
+      "title": "Introducing AMD Helion, Agentic AI Compute at Rack Scale",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
+      "source_id": "amd_news",
+      "category": "conference",
+      "priority": 2,
+      "published_date": "2026-10-12",
+      "first_seen": "2026-11-16",
+      "last_seen": "2026-12-19",
+      "matched_issuers": [
+        "amd"
+      ],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
+      "id": "official-df089297531bee7d2d1d",
+      "title": "Chairmen Moolenaar and Mast Release Complete Transcript of Jensen Huang Transcribed Interview",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-jensen-huang-transcribed-interview",
+      "source_id": "house_china_select",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-04",
+      "first_seen": "2026-12-05",
       "last_seen": "2026-12-18",
       "matched_issuers": [
         "nvidia"
@@ -320,134 +1425,6 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
-      "id": "official-cf43bdf1328935a67eb6",
-      "title": "Ollive AI keeps agents in check with the Decisions API and Codex",
-      "url": "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-cf141fdc12f8c7b19cbc",
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-cf030aa2cfc262793e89",
-      "title": "Honoring human rights defenders",
-      "url": "https://openai.com/index/honoring-human-rights-defenders",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-10",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-ce196ca9fba47cb74cfc",
-      "title": "Partnerships",
-      "url": "https://www.anthropic.com/news/partnerships",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-c530ccf1893932c2fbed",
-      "title": "Introducing GPT‑6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-11",
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-c4a1f46e5a98744a7c57",
-      "title": "Introducing the Anthropic Cyber Mission",
-      "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-c3f9aa1e97f35f2465d0",
-      "title": "An update on independent evaluators",
-      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-c1161beae27cd07e090f",
-      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say",
-      "url": "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
       "id": "official-c06ed5f19c986af56ead",
       "title": "Moolenaar: Chip Smuggling Indictments Help Protect Our Country",
       "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-chip-smuggling-indictments-help-protect-our-country",
@@ -458,183 +1435,6 @@
       "first_seen": "2026-12-09",
       "last_seen": "2026-12-18",
       "matched_issuers": [],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-bf8ca1f193d0a6c2772a",
-      "title": "NVIDIA’s Gilad Shainer: The Network Connects Racks of Servers Into ‘One Computer’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-gilad-shainer/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-03",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-be7dd943d58146611d41",
-      "title": "How teams across MIXI build software with Codex",
-      "url": "https://openai.com/business/customer-stories/mixi-codex",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-bdc7b775ab8d2106278d",
-      "title": "Donating Agent Skills to the Agentic AI Foundation",
-      "url": "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic",
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-b9e09e746230010f2793",
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-16",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-b84e219ff43e3a585809",
-      "title": "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit",
-      "url": "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-ad577cc4d385593cb7c0",
-      "title": "Preparing for the 2026 US midterms",
-      "url": "https://www.anthropic.com/news/2026-us-midterms",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-a9e79e8ade0e86345d99",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-a8722a209a0e9f01b5ea",
-      "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
-      "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-a58b563236f7ed13b40d",
-      "title": "NVIDIA’s Kari Briski: Open Models Are Driving a ‘Fundamental Shift in Developing and Building Software’",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-kari-briski-open-models/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-a0595c813318ccae8c08",
-      "title": "Investing in the public benefit",
-      "url": "https://www.anthropic.com/news/public-benefit-fund",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-a0301e55837439a5c8d3",
-      "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
-      "url": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
@@ -650,70 +1450,6 @@
       "last_seen": "2026-12-18",
       "matched_issuers": [
         "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-9a064d95901e645ea065",
-      "title": "Anthropic files S-1 with the SEC for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/s1-sec",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-974ad9b2839a5e5f6e74",
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-97161381e48e03ce8156",
-      "title": "ICYMI: Moolenaar Discusses the Future of the Select Committee, and NVIDIA, on School of War Podcast",
-      "url": "https://chinaselectcommittee.house.gov/media/press-releases/icymi-moolenaar-discusses-the-future-of-the-select-committee-and-nvidia-on-school-of-war-podcast",
-      "source_id": "house_china_select",
-      "category": "policy",
-      "priority": 3,
-      "published_date": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-9439dd70b084efa2729a",
-      "title": "Jensen Huang Joins Agent Safety Panel at GTC Washington, DC",
-      "url": "https://blogs.nvidia.com/blog/jensen-huang-agent-safety-panel-gtc-dc/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-02",
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -735,132 +1471,6 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
-      "id": "official-88ab0d834e140996004a",
-      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-87588e29dd0215bb9508",
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-8613b98d30c20058ed6a",
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-84757a8b6e04ab0dc5be",
-      "title": "Anthropic launches roadshow for proposed initial public offering",
-      "url": "https://www.anthropic.com/news/roadshow-launch",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-753f06bdc4db4339fd31",
-      "title": "What Should Companies Invest in When AI Models Keep Getting Better?",
-      "url": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-6d06dba83f891210d944",
-      "title": "Chairmen Mast and Moolenaar Release Complete Transcript of Tim Teter Transcribed Interview",
-      "url": "https://foreignaffairs.house.gov/news/press-releases/chairmen-mast-and-moolenaar-release-complete-transcript-of-tim-teter-transcribed-interview",
-      "source_id": "house_foreign_affairs",
-      "category": "policy",
-      "priority": 3,
-      "published_date": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-6950f6169e819866442d",
-      "title": "Open call for guest investigators in the life sciences",
-      "url": "https://www.anthropic.com/news/open-call-guest-investigators-life-sciences",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-671d8896aef41cdef608",
-      "title": "South and Central Asia Subcommittee Chairman Huizenga Delivers Opening Statement at Hearing on The Rise of Robotics: The Next Front in the AI Arms Race",
-      "url": "https://foreignaffairs.house.gov/news/press-releases/south-and-central-asia-subcommittee-chairman-huizenga-delivers-opening-statement-at-hearing-on-the-rise-of-robotics-the-next-front-in-the-ai-arms-race",
-      "source_id": "house_foreign_affairs",
-      "category": "policy",
-      "priority": 3,
-      "published_date": "2026-12-09",
-      "first_seen": "2026-12-10",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
       "id": "official-64afb9cddd375a36a047",
       "title": "Top Five Takeaways From Jensen Huang's Transcribed Interview With The House Foreign Affairs Committee",
       "url": "https://foreignaffairs.house.gov/news/press-releases/top-five-takeaways-from-jensen-huang-s-transcribed-interview-with-the-house-foreign-affairs-committee",
@@ -872,149 +1482,6 @@
       "last_seen": "2026-12-18",
       "matched_issuers": [
         "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-620dd4cd8a62a45fc010",
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-16",
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-550f4d88633d42452645",
-      "title": "Expanding our partnership with GSA to bring Claude to all levels of government",
-      "url": "https://www.anthropic.com/news/expanding-partnership-gsa",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-5410625b4f9dcddccce5",
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-503f3402fc5179745386",
-      "title": "Moolenaar: Data-Labelling Companies Jeopardize America's Competitive Advantage in AI Race",
-      "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-data-labelling-companies-jeopardize-america-s-competitive-advantage-in-ai-race",
-      "source_id": "house_china_select",
-      "category": "policy",
-      "priority": 3,
-      "published_date": "2026-12-17",
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-4e8d7ac29fe69b03c9dc",
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-4e66a7e453a3193bb5cb",
-      "title": "2026 Usage Policy update",
-      "url": "https://www.anthropic.com/news/2026-usage-policy-update",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-4e15380ee7ce05b52ce0",
-      "title": "The judgement bubble",
-      "url": "https://openai.com/index/the-judgement-bubble",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-15",
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-4dc1b7a8c0508de0bbda",
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic",
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-41662e5aecd5b067d63c",
-      "title": "Investing in San Francisco",
-      "url": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-10",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -1052,184 +1519,6 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
-      "id": "official-3a9595ec72d2a84a6388",
-      "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
-      "url": "https://blogs.nvidia.com/blog/grid-data-centers/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-03",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-38c35aacca94d0ae047f",
-      "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
-      "url": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amazon",
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-3536a8cadcdfd28c9258",
-      "title": "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate the Quantum Timeline",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-sam-stanwyck-quantum/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-03",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-297804c941d40c1c012f",
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-15",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-262bf506e3e1dae9622e",
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-10",
-      "first_seen": "2026-12-11",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-252684366be4bd9dc11d",
-      "title": "Physicist Christopher Stubbs joins Anthropic's Long-Term Benefit Trust",
-      "url": "https://www.anthropic.com/news/christopher-stubbs-joins-long-term-benefit-trust",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-241a0eb7150b75c2c4dd",
-      "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
-      "url": "https://www.anthropic.com/news/singapore-office-opening",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-208b3a1dea49e9e64901",
-      "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-02",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-1f282b975e7eca9219ac",
-      "title": "NVIDIA’s Ian Buck: America’s SI Factories Are Being Built at Home, and Headed to Orbit",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-01",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia",
-        "spacex"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-1db277e961ee58c48959",
-      "title": "NVIDIA Open Models Invite Researchers to Break Ground Across Fields",
-      "url": "https://blogs.nvidia.com/blog/neurips-open-models-research/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-07",
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-18c4d44b746c5f8c7875",
-      "title": "Policy principles for embedding independent evaluators in frontier AI companies",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "source_id": "anthropic_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "anthropic"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
       "id": "official-0b9765781a8a79a8b292",
       "title": "Chairmen Moolenaar and Mast Release Complete Transcript of NVIDIA General Counsel Tim Teter's Transcribed Interview",
       "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview",
@@ -1241,231 +1530,6 @@
       "last_seen": "2026-12-18",
       "matched_issuers": [
         "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-07658956d3a447949aaa",
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-062ab09e0119b326dbd6",
-      "title": "Preserving human understanding in the age of superintelligence",
-      "url": "https://openai.com/index/preserving-human-understanding",
-      "source_id": "openai_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-14",
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "openai"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-0570db0b3beb70ac2e0f",
-      "title": "‘What Matters Is Doing It’: US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mission’s First Year",
-      "url": "https://blogs.nvidia.com/blog/doe-genesis-mission-gtc-dc-26/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-02",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-01df601e34740c0609b7",
-      "title": "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-2026-rory-kelleher-healthcare/",
-      "source_id": "nvidia_news",
-      "category": "conference",
-      "priority": 3,
-      "published_date": "2026-12-03",
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "nvidia"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-fcb9e77270940ced63a1",
-      "title": "AMD to Report Fiscal Third Quarter 2026 Financial Results",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1300/amd-to-report-fiscal-third-quarter-2026-financial-results",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-10-06",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-df5bb517e16f336f845e",
-      "title": "AMD Completes Acquisition of World Labs",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1306/amd-completes-acquisition-of-world-labs",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-11-16",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-a763319f57e7309eed5e",
-      "title": "AMD and Meta Advance Strategic Partnership to Power Meta’s Superintelligence Infrastructure",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1302/amd-and-meta-advance-strategic-partnership-to-power-metas-superintelligence-infrastructure",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-10-27",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amd",
-        "meta"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-7d988c0051d271f6e7dc",
-      "title": "AMD EPYC Expands Its Leadership at the Foundation of AI",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1304/amd-epyc-expands-its-leadership-at-the-foundation-of-ai",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-11-09",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-761f4df0826de6447655",
-      "title": "AMD and HPE Accelerate AI Deployment and Enterprise Modernization for Customers",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1308/amd-and-hpe-accelerate-ai-deployment-and-enterprise-modernization-for-customers",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-12-02",
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-50e36827f339577a87ad",
-      "title": "AMD Reports Third Quarter 2026 Financial Results",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-11-03",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-2c177b9d21085eb9c728",
-      "title": "AMD Showcases 6th Gen AMD EPYC Processors to Lead Next Era of AI and Enterprise Computing",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1305/amd-showcases-6th-gen-amd-epyc-processors-to-lead-next-era-of-ai-and-enterprise-computing",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-11-10",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-242544bd95e06fcb6952",
-      "title": "AMD-Powered Lux Supercomputer Opens to Scientific Users at Oak Ridge, Becoming First AI Factory for DOE’s Genesis Mission",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1307/amd-powered-lux-supercomputer-opens-to-scientific-users-at-oak-ridge-becoming-first-ai-factory-for-does-genesis-mission",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-11-16",
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-19ec3b8be29075a9e179",
-      "title": "AMD Announces Executive Appointments and Leadership Transitions to Support Next Phase of Growth",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1309/amd-announces-executive-appointments-and-leadership-transitions-to-support-next-phase-of-growth",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-12-08",
-      "first_seen": "2026-12-09",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amd"
-      ],
-      "review_status": "needs_review",
-      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-013238a25b04ff0a4da6",
-      "title": "Introducing AMD Helion, Agentic AI Compute at Rack Scale",
-      "url": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
-      "source_id": "amd_news",
-      "category": "conference",
-      "priority": 2,
-      "published_date": "2026-10-12",
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-18",
-      "matched_issuers": [
-        "amd"
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
