@@ -1087,6 +1087,20 @@
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
     },
     {
+      "id": "official-245951c2f2923aa75130",
+      "title": "Chairman Mast Applauds Senate Passage of Landmark Chip Export Control Legislation",
+      "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-mast-applauds-senate-passage-of-landmark-chip-export-control-legislation",
+      "source_id": "house_foreign_affairs",
+      "category": "policy",
+      "priority": 3,
+      "published_date": "2026-12-20",
+      "first_seen": "2026-12-21",
+      "last_seen": "2026-12-21",
+      "matched_issuers": [],
+      "review_status": "needs_review",
+      "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
+    },
+    {
       "id": "official-241a0eb7150b75c2c4dd",
       "title": "Anthropic opens Singapore office and signs MOU with the Government of Singapore",
       "url": "https://www.anthropic.com/news/singapore-office-opening",
