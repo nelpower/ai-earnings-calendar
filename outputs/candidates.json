@@ -1,5 +1,5 @@
 {
-  "checked_on": "2026-12-20",
+  "checked_on": "2026-12-21",
   "candidates": [
     {
       "id": "official-fe60ee37811638a261d1",
@@ -10,7 +10,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -26,7 +26,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "meta"
       ],
@@ -43,10 +43,10 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [],
       "review_status": "needs_review",
-      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
+      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。",
       "content_hash": "ee7094c95c5c90519918"
     },
     {
@@ -58,7 +58,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-21",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -74,7 +74,7 @@
       "priority": 3,
       "published_date": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -90,7 +90,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -106,7 +106,7 @@
       "priority": 3,
       "published_date": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -120,7 +120,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -136,7 +136,7 @@
       "priority": 3,
       "published_date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -152,7 +152,7 @@
       "priority": 3,
       "published_date": "2026-12-04",
       "first_seen": "2026-12-05",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -168,7 +168,7 @@
       "priority": 3,
       "published_date": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -184,7 +184,7 @@
       "priority": 3,
       "published_date": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -200,7 +200,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -216,7 +216,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -232,7 +232,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -248,7 +248,7 @@
       "priority": 3,
       "published_date": "2026-12-14",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -264,7 +264,7 @@
       "priority": 3,
       "published_date": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -280,7 +280,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -296,7 +296,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -312,7 +312,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -328,7 +328,7 @@
       "priority": 3,
       "published_date": "2026-12-14",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -344,7 +344,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -360,7 +360,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -376,7 +376,7 @@
       "priority": 3,
       "published_date": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -392,7 +392,7 @@
       "priority": 3,
       "published_date": "2026-12-11",
       "first_seen": "2026-12-12",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -408,7 +408,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -424,7 +424,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -440,7 +440,7 @@
       "priority": 3,
       "published_date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -456,7 +456,7 @@
       "priority": 3,
       "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -472,7 +472,7 @@
       "priority": 3,
       "published_date": "2026-12-14",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -488,7 +488,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic",
         "openai"
@@ -505,7 +505,7 @@
       "priority": 3,
       "published_date": "2026-12-16",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -521,7 +521,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -537,7 +537,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -553,7 +553,7 @@
       "priority": 3,
       "published_date": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -569,7 +569,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -585,7 +585,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -601,7 +601,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -617,7 +617,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -633,7 +633,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -649,7 +649,7 @@
       "priority": 3,
       "published_date": "2026-12-14",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -665,7 +665,7 @@
       "priority": 3,
       "published_date": "2026-12-14",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -681,7 +681,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-03",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -697,7 +697,7 @@
       "priority": 3,
       "published_date": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -713,7 +713,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-11",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -729,7 +729,7 @@
       "priority": 3,
       "published_date": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -745,7 +745,7 @@
       "priority": 3,
       "published_date": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -761,7 +761,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -777,7 +777,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -793,7 +793,7 @@
       "priority": 3,
       "published_date": "2026-12-14",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -809,7 +809,7 @@
       "priority": 3,
       "published_date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -825,7 +825,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -841,7 +841,7 @@
       "priority": 3,
       "published_date": "2026-12-09",
       "first_seen": "2026-12-10",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -855,7 +855,7 @@
       "priority": 3,
       "published_date": "2026-12-16",
       "first_seen": "2026-12-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -871,7 +871,7 @@
       "priority": 3,
       "published_date": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -887,7 +887,7 @@
       "priority": 3,
       "published_date": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -903,7 +903,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -919,7 +919,7 @@
       "priority": 3,
       "published_date": "2026-12-14",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -935,7 +935,7 @@
       "priority": 3,
       "published_date": "2026-12-17",
       "first_seen": "2026-12-18",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
@@ -949,7 +949,7 @@
       "priority": 3,
       "published_date": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -965,7 +965,7 @@
       "priority": 3,
       "published_date": "2026-12-15",
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -981,7 +981,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-06",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic",
         "openai"
@@ -998,7 +998,7 @@
       "priority": 3,
       "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1014,7 +1014,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amazon",
         "nvidia"
@@ -1031,7 +1031,7 @@
       "priority": 3,
       "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1047,7 +1047,7 @@
       "priority": 3,
       "published_date": "2026-12-18",
       "first_seen": "2026-12-19",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -1063,7 +1063,7 @@
       "priority": 3,
       "published_date": "2026-12-15",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -1079,7 +1079,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -1095,7 +1095,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -1111,7 +1111,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1127,7 +1127,7 @@
       "priority": 3,
       "published_date": "2026-12-01",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia",
         "spacex"
@@ -1144,7 +1144,7 @@
       "priority": 3,
       "published_date": "2026-12-07",
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1160,7 +1160,7 @@
       "priority": 3,
       "published_date": null,
       "first_seen": "2026-12-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "anthropic"
       ],
@@ -1176,7 +1176,7 @@
       "priority": 3,
       "published_date": "2026-12-14",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -1192,7 +1192,7 @@
       "priority": 3,
       "published_date": "2026-12-14",
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "openai"
       ],
@@ -1208,7 +1208,7 @@
       "priority": 3,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1224,7 +1224,7 @@
       "priority": 3,
       "published_date": "2026-12-03",
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "nvidia"
       ],
@@ -1240,7 +1240,7 @@
       "priority": 2,
       "published_date": "2026-10-06",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amd"
       ],
@@ -1256,7 +1256,7 @@
       "priority": 2,
       "published_date": "2026-11-16",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amd"
       ],
@@ -1272,7 +1272,7 @@
       "priority": 2,
       "published_date": "2026-10-27",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amd",
         "meta"
@@ -1289,7 +1289,7 @@
       "priority": 2,
       "published_date": "2026-11-09",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amd"
       ],
@@ -1305,7 +1305,7 @@
       "priority": 2,
       "published_date": "2026-12-02",
       "first_seen": "2026-12-02",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amd"
       ],
@@ -1321,7 +1321,7 @@
       "priority": 2,
       "published_date": "2026-11-03",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amd"
       ],
@@ -1337,7 +1337,7 @@
       "priority": 2,
       "published_date": "2026-11-10",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amd"
       ],
@@ -1353,7 +1353,7 @@
       "priority": 2,
       "published_date": "2026-11-16",
       "first_seen": "2026-11-17",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amd"
       ],
@@ -1369,7 +1369,7 @@
       "priority": 2,
       "published_date": "2026-12-08",
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amd"
       ],
@@ -1385,7 +1385,7 @@
       "priority": 2,
       "published_date": "2026-10-12",
       "first_seen": "2026-11-16",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-21",
       "matched_issuers": [
         "amd"
       ],
