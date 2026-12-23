@@ -1,12 +1,12 @@
 {
-  "checked_on": "2026-12-23",
+  "checked_on": "2026-12-24",
   "status": "degraded",
   "company_count": 183,
   "issuer_count": 20,
   "official_source_count": 17,
-  "failed_partitions": 13,
+  "failed_partitions": 14,
   "stale_events": 0,
-  "pending_candidates": 301,
+  "pending_candidates": 302,
   "event_counts": {
     "conference": 1,
     "earnings": 71,
@@ -23,8 +23,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -35,8 +35,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -47,8 +47,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -59,8 +59,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -71,8 +71,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -83,8 +83,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -95,8 +95,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -107,8 +107,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -119,8 +119,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -131,8 +131,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -143,8 +143,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -155,8 +155,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -167,8 +167,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -179,8 +179,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -191,8 +191,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -203,8 +203,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -215,8 +215,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -227,8 +227,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -239,8 +239,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -251,8 +251,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -263,8 +263,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -275,8 +275,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -287,8 +287,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -299,8 +299,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -311,8 +311,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -323,8 +323,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -335,8 +335,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -347,8 +347,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -359,8 +359,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -371,8 +371,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -383,8 +383,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -395,8 +395,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -407,8 +407,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -419,8 +419,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -431,8 +431,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -443,8 +443,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -455,8 +455,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -467,8 +467,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -479,8 +479,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -491,8 +491,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -503,8 +503,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -515,8 +515,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -527,8 +527,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -539,8 +539,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -551,8 +551,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -563,8 +563,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -575,8 +575,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -587,8 +587,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -599,8 +599,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -611,8 +611,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -623,8 +623,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -635,8 +635,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -647,8 +647,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -659,8 +659,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -671,8 +671,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -683,8 +683,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -695,8 +695,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -707,8 +707,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -719,8 +719,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -731,8 +731,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -743,8 +743,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -755,8 +755,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -767,8 +767,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -779,8 +779,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -791,8 +791,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -803,8 +803,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -815,8 +815,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -827,8 +827,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -839,8 +839,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -851,8 +851,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -863,8 +863,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -875,8 +875,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -887,8 +887,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -899,8 +899,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -911,8 +911,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -923,8 +923,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -935,8 +935,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -947,8 +947,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -959,8 +959,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -971,8 +971,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -983,8 +983,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -995,8 +995,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1007,8 +1007,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1019,8 +1019,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1031,8 +1031,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1043,8 +1043,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1055,8 +1055,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1067,8 +1067,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1079,8 +1079,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1091,8 +1091,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1103,8 +1103,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1115,8 +1115,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1127,8 +1127,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1139,8 +1139,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1151,8 +1151,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1163,8 +1163,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1175,8 +1175,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1187,8 +1187,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1199,8 +1199,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1211,8 +1211,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1223,8 +1223,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1235,8 +1235,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1247,8 +1247,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1259,8 +1259,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1271,8 +1271,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1283,8 +1283,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1295,8 +1295,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1307,8 +1307,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1319,8 +1319,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1331,8 +1331,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1343,8 +1343,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1355,8 +1355,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1367,8 +1367,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1379,8 +1379,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1391,8 +1391,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1403,8 +1403,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1415,8 +1415,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1427,8 +1427,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1439,8 +1439,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1451,8 +1451,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1463,8 +1463,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1475,8 +1475,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1487,8 +1487,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1499,8 +1499,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1511,8 +1511,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1523,8 +1523,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1535,8 +1535,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1547,8 +1547,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1559,8 +1559,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1571,8 +1571,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1583,8 +1583,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1595,8 +1595,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1607,8 +1607,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1619,8 +1619,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1631,8 +1631,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1643,8 +1643,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1655,8 +1655,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1667,8 +1667,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1679,8 +1679,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1691,8 +1691,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1703,8 +1703,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1715,8 +1715,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1727,8 +1727,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1739,8 +1739,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1751,8 +1751,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1763,8 +1763,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1775,8 +1775,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1787,8 +1787,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1799,8 +1799,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1811,8 +1811,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1823,8 +1823,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1835,8 +1835,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1847,8 +1847,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1859,8 +1859,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1871,8 +1871,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1883,8 +1883,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1895,8 +1895,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1907,8 +1907,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1919,8 +1919,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1931,8 +1931,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1943,8 +1943,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1955,8 +1955,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1967,8 +1967,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1979,8 +1979,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -1991,8 +1991,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2003,8 +2003,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2015,8 +2015,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2027,8 +2027,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2039,8 +2039,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2051,8 +2051,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2063,8 +2063,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2075,8 +2075,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2087,8 +2087,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2099,8 +2099,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2111,8 +2111,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2123,8 +2123,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2135,8 +2135,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2147,8 +2147,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2159,8 +2159,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2171,8 +2171,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2183,8 +2183,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2195,8 +2195,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2207,8 +2207,8 @@
       "accepted": 0,
       "rejected": 1,
       "detail": "Scheduled date outside display window",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2219,9 +2219,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "2026-12-17",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "source": "nasdaq_ipo",
@@ -2231,9 +2231,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "",
-      "consecutive_failures": 112
+      "consecutive_failures": 113
     },
     {
       "source": "nasdaq_ipo",
@@ -2243,9 +2243,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "source": "nasdaq_lockup",
@@ -2255,9 +2255,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "2026-12-17",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "source": "nasdaq_lockup",
@@ -2267,9 +2267,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "2026-12-17",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "source": "nasdaq_lockup",
@@ -2279,9 +2279,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "2026-12-17",
-      "consecutive_failures": 18
+      "consecutive_failures": 19
     },
     {
       "source": "official_discovery",
@@ -2291,8 +2291,8 @@
       "accepted": 0,
       "rejected": 8,
       "detail": "0 verified calendar event(s); 0 review lead(s)",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2303,8 +2303,8 @@
       "accepted": 10,
       "rejected": 0,
       "detail": "0 verified calendar event(s); 10 review lead(s)",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2315,9 +2315,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "ValueError: redirect outside configured official domains",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "2026-11-20",
-      "consecutive_failures": 100
+      "consecutive_failures": 101
     },
     {
       "source": "official_discovery",
@@ -2327,21 +2327,21 @@
       "accepted": 22,
       "rejected": 0,
       "detail": "0 verified calendar event(s); 22 review lead(s)",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
       "source": "official_discovery",
       "partition": "bea_schedule",
-      "status": "ok",
-      "fetched": 1,
-      "accepted": 1,
+      "status": "invalid_schema",
+      "fetched": 0,
+      "accepted": 0,
       "rejected": 0,
-      "detail": "0 verified calendar event(s); 1 review lead(s)",
-      "checked_on": "2026-12-23",
+      "detail": "ValueError: official schedule markers missing (blocked or changed HTML)",
+      "checked_on": "2026-12-24",
       "last_success": "2026-12-23",
-      "consecutive_failures": 0
+      "consecutive_failures": 1
     },
     {
       "source": "official_discovery",
@@ -2351,9 +2351,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.bls.gov/schedule/2026/home.htm",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "",
-      "consecutive_failures": 113
+      "consecutive_failures": 114
     },
     {
       "source": "official_discovery",
@@ -2363,8 +2363,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "0 verified calendar event(s); 1 review lead(s)",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2375,8 +2375,8 @@
       "accepted": 5,
       "rejected": 14,
       "detail": "0 verified calendar event(s); 5 review lead(s)",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2387,8 +2387,8 @@
       "accepted": 6,
       "rejected": 4,
       "detail": "0 verified calendar event(s); 6 review lead(s)",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2399,8 +2399,8 @@
       "accepted": 1,
       "rejected": 0,
       "detail": "1 verified calendar event(s); 0 review lead(s)",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2411,20 +2411,20 @@
       "accepted": 20,
       "rejected": 0,
       "detail": "0 verified calendar event(s); 20 review lead(s)",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
       "source": "official_discovery",
       "partition": "openai_news",
       "status": "ok",
-      "fetched": 1490,
+      "fetched": 1491,
       "accepted": 24,
       "rejected": 0,
       "detail": "0 verified calendar event(s); 24 review lead(s)",
-      "checked_on": "2026-12-23",
-      "last_success": "2026-12-23",
+      "checked_on": "2026-12-24",
+      "last_success": "2026-12-24",
       "consecutive_failures": 0
     },
     {
@@ -2435,9 +2435,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0000002488.json",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "",
-      "consecutive_failures": 113
+      "consecutive_failures": 114
     },
     {
       "source": "official_discovery",
@@ -2447,9 +2447,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0002130357.json",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "",
-      "consecutive_failures": 113
+      "consecutive_failures": 114
     },
     {
       "source": "official_discovery",
@@ -2459,9 +2459,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0001045810.json",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "",
-      "consecutive_failures": 113
+      "consecutive_failures": 114
     },
     {
       "source": "official_discovery",
@@ -2471,9 +2471,9 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "ValueError: official calendar rows missing",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "2026-12-09",
-      "consecutive_failures": 42
+      "consecutive_failures": 43
     },
     {
       "source": "official_discovery",
@@ -2483,28 +2483,17 @@
       "accepted": 0,
       "rejected": 0,
       "detail": "ValueError: official listing links missing",
-      "checked_on": "2026-12-23",
+      "checked_on": "2026-12-24",
       "last_success": "2026-12-09",
-      "consecutive_failures": 42
+      "consecutive_failures": 43
     }
   ],
   "warnings": [
-    {
-      "kind": "manual_review_due",
-      "count": 1
-    },
     {
       "kind": "macro_seed_expiring",
       "last_date": "2026-12-23"
     }
   ],
   "date_conflicts": [],
-  "manual_review_due": [
-    {
-      "title": "PCE 物价指数 (11月)",
-      "date": "2026-12-23",
-      "last_verified": "2026-11-16",
-      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index"
-    }
-  ]
+  "manual_review_due": []
 }
