@@ -3,26 +3,6 @@
   "today": "2026-12-24",
   "events": [
     {
-      "date": "2026-12-23",
-      "category": "macro",
-      "title": "PCE 物价指数 (11月)",
-      "importance": 2,
-      "end_date": "",
-      "time_et": "08:30",
-      "tickers": [],
-      "watch": "美联储最看重的通胀指标,影响降息时点",
-      "source_url": "https://www.bea.gov/data/personal-consumption-expenditures-price-index",
-      "meta": {
-        "verified_on": "2026-11-16",
-        "verification_url": "https://www.bea.gov/news/schedule",
-        "event_id": "fe13fa1656fd751588f1740d",
-        "identity_generated": true,
-        "ics_uid": "2026-12-23-macro-987aa7bf14@ai-earnings-calendar",
-        "revision": 0,
-        "modified_on": "2026-11-16"
-      }
-    },
-    {
       "date": "2027-01-01",
       "category": "industry",
       "title": "韩国 12月全月出口数据 (含半导体,1日发布)",
@@ -455,8 +435,8 @@
         "ticker": "LRCX",
         "subsector": "Semiconductor equipment",
         "date_confirmed": true,
-        "eps_estimate": 2.35019,
-        "revenue_estimate": 8645369720.0,
+        "eps_estimate": 2.34941,
+        "revenue_estimate": 8643520980.0,
         "revenue_currency": "USD",
         "last_quarter": "2026-09-30",
         "last_eps_actual": 2.2,
