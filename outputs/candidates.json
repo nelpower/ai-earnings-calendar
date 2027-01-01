@@ -35,6 +35,21 @@
       "content_hash": "00bde0237e8730292b65"
     },
     {
+      "id": "official-fd4e4b2ac67cbbe55078",
+      "title": "BEA 官方经济数据日程复核",
+      "url": "https://www.bea.gov/news/schedule",
+      "source_id": "bea_schedule",
+      "category": "macro",
+      "priority": 3,
+      "published_date": null,
+      "first_seen": "2026-11-16",
+      "last_seen": "2027-01-01",
+      "matched_issuers": [],
+      "review_status": "needs_review",
+      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
+      "content_hash": "5e83ce678ee2f17767f4"
+    },
+    {
       "id": "official-fd109fdc361c3cd3d582",
       "title": "Anthropic announces closing of initial public offering, including full exercise of underwriters’ option to purchase additional shares, and closing of concurrent private placement",
       "url": "https://www.anthropic.com/news/ipo-close",
@@ -1416,21 +1431,6 @@
       ],
       "review_status": "needs_review",
       "reason": "官方公告线索；发布日期不是活动日期，待核验具体日程。"
-    },
-    {
-      "id": "official-fd4e4b2ac67cbbe55078",
-      "title": "BEA 官方经济数据日程复核",
-      "url": "https://www.bea.gov/news/schedule",
-      "source_id": "bea_schedule",
-      "category": "macro",
-      "priority": 3,
-      "published_date": null,
-      "first_seen": "2026-11-16",
-      "last_seen": "2026-12-23",
-      "matched_issuers": [],
-      "review_status": "needs_review",
-      "reason": "官方专门日程复核：核对已录日期、年份、改期与新增条目；不将网页更新时间当活动日期。 官方日程内容自上次观察已变更。",
-      "content_hash": "015d4c346971ad80132d"
     },
     {
       "id": "official-974ad9b2839a5e5f6e74",

@@ -4,7 +4,7 @@
   "company_count": 183,
   "issuer_count": 20,
   "official_source_count": 17,
-  "failed_partitions": 13,
+  "failed_partitions": 11,
   "stale_events": 0,
   "pending_candidates": 303,
   "event_counts": {
@@ -2212,18 +2212,6 @@
     },
     {
       "source": "nasdaq_ipo",
-      "partition": "2026-12",
-      "status": "failed",
-      "fetched": 0,
-      "accepted": 0,
-      "rejected": 0,
-      "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
-      "checked_on": "2027-01-01",
-      "last_success": "2026-12-17",
-      "consecutive_failures": 44
-    },
-    {
-      "source": "nasdaq_ipo",
       "partition": "2027-01",
       "status": "failed",
       "fetched": 0,
@@ -2232,7 +2220,7 @@
       "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
       "checked_on": "2027-01-01",
       "last_success": "",
-      "consecutive_failures": 138
+      "consecutive_failures": 139
     },
     {
       "source": "nasdaq_ipo",
@@ -2244,7 +2232,7 @@
       "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
       "checked_on": "2027-01-01",
       "last_success": "",
-      "consecutive_failures": 44
+      "consecutive_failures": 45
     },
     {
       "source": "nasdaq_lockup",
@@ -2256,7 +2244,7 @@
       "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
       "checked_on": "2027-01-01",
       "last_success": "2026-12-17",
-      "consecutive_failures": 44
+      "consecutive_failures": 45
     },
     {
       "source": "nasdaq_lockup",
@@ -2268,7 +2256,7 @@
       "detail": "HTTPSConnectionPool(host='api.nasdaq.com', port=443): Read timed out. (read timeout=20)",
       "checked_on": "2027-01-01",
       "last_success": "2026-12-17",
-      "consecutive_failures": 44
+      "consecutive_failures": 45
     },
     {
       "source": "official_discovery",
@@ -2304,7 +2292,7 @@
       "detail": "ValueError: redirect outside configured official domains",
       "checked_on": "2027-01-01",
       "last_success": "2026-11-20",
-      "consecutive_failures": 126
+      "consecutive_failures": 127
     },
     {
       "source": "official_discovery",
@@ -2321,14 +2309,14 @@
     {
       "source": "official_discovery",
       "partition": "bea_schedule",
-      "status": "invalid_schema",
-      "fetched": 0,
-      "accepted": 0,
+      "status": "ok",
+      "fetched": 1,
+      "accepted": 1,
       "rejected": 0,
-      "detail": "ValueError: official schedule markers missing (blocked or changed HTML)",
+      "detail": "0 verified calendar event(s); 1 review lead(s)",
       "checked_on": "2027-01-01",
-      "last_success": "2026-12-23",
-      "consecutive_failures": 26
+      "last_success": "2027-01-01",
+      "consecutive_failures": 0
     },
     {
       "source": "official_discovery",
@@ -2340,7 +2328,7 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://www.bls.gov/schedule/2027/home.htm",
       "checked_on": "2027-01-01",
       "last_success": "",
-      "consecutive_failures": 139
+      "consecutive_failures": 140
     },
     {
       "source": "official_discovery",
@@ -2424,7 +2412,7 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0000002488.json",
       "checked_on": "2027-01-01",
       "last_success": "",
-      "consecutive_failures": 139
+      "consecutive_failures": 140
     },
     {
       "source": "official_discovery",
@@ -2436,7 +2424,7 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0002130357.json",
       "checked_on": "2027-01-01",
       "last_success": "",
-      "consecutive_failures": 139
+      "consecutive_failures": 140
     },
     {
       "source": "official_discovery",
@@ -2448,7 +2436,7 @@
       "detail": "HTTPError: 403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0001045810.json",
       "checked_on": "2027-01-01",
       "last_success": "",
-      "consecutive_failures": 139
+      "consecutive_failures": 140
     },
     {
       "source": "official_discovery",
@@ -2460,7 +2448,7 @@
       "detail": "ValueError: official calendar rows missing",
       "checked_on": "2027-01-01",
       "last_success": "2026-12-09",
-      "consecutive_failures": 68
+      "consecutive_failures": 69
     },
     {
       "source": "official_discovery",
@@ -2472,7 +2460,7 @@
       "detail": "ValueError: official listing links missing",
       "checked_on": "2027-01-01",
       "last_success": "2026-12-09",
-      "consecutive_failures": 68
+      "consecutive_failures": 69
     }
   ],
   "warnings": [],
